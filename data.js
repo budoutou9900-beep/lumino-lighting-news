@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.04  08:51",
+  "fetchedAt": "2026.12.04  17:39",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -13,11 +13,11 @@ window.LUMINO_DATA = {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "デザイン情報サイト[JDN]": {
+    "大林組": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "装苑ONLINE": {
+    "やしおん": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
@@ -25,23 +25,23 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "大林組": {
+    "美術展ナビ": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "Newscast.jp": {
+    "ELLE": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "美術展ナビ": {
+    "産経ニュース": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "TECTURE MAG（テクチャーマガジン）": {
+    "AXIS": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "AXIS": {
+    "東京新聞": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
@@ -53,7 +53,7 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "日テレNEWS NNN": {
+    "西日本新聞me": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
@@ -115,20 +115,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
+      "source": "大林組",
       "cat": "Architecture",
       "date": "2026.12.04",
-      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
+      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "装苑ONLINE",
-      "cat": "Art",
+      "source": "やしおん",
+      "cat": "Architecture",
       "date": "2026.12.04",
-      "title": "ガラス作家 和田朋子の初の照明作品が展示される個展「Abode of Dreams」が開催！",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2c3JRS0oxbW9Eb212MVdqS3pJM0QzV3FaTFJzeWhBd2ZfSjdPcFZUdWRVWGRqR1RMQ2VUQ2ZtQ3dhdTJVdW1iNGRuQ05VR1N6cm8xMFF3?oc=5",
+      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -142,24 +142,6 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "大林組",
-      "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "Newscast.jp",
-      "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2026.12.04",
@@ -169,20 +151,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "TECTURE MAG（テクチャーマガジン）",
+      "source": "ELLE",
       "cat": "Art",
       "date": "2026.12.04",
-      "title": "DNライティング「新商品発表オンライン展示会」",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ha0hjLUNjbmlRX0tJMzdTRG9iZUN4RUtzNWh6YmxOTnY1TjFvd2VRTXYzN0pFSFVKWXpCbnhMVnhOZ3VlR3FPVE90Z0FicVE3TElpY2t1NA?oc=5",
+      "title": "アクタス・横浜店にて、照明の大展示会「101灯のあかり展」開催中",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3Rad0ZjTUpRdVdyTzJ5Y2V3bjI2emQzTVZFQVlIdUVpQlV5cDNmQm5ZMVkzdEdpRUVDYU93QUllUGNrLWZQekE4bEVNLTdGck5nZ01lMmFMbWdodjhpOUZveE1lUEcxaTVlTXRubUdLN0hRdWt5WjI3VjMzWmhsNklWRF9OcnlWRGdKa1BQdms0cmk2ZHc?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "AXIS",
+      "source": "産経ニュース",
       "cat": "Art",
       "date": "2026.12.04",
-      "title": "内田繁が手がけた貴重な照明を展示 展覧会「Three Tenderly」開催",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qLWxocEV6ZGFmYTFVM0pkX0VYcE0yZGw4N1BmNzg0QjdWYzc3MjZPVm1razlUdTNidS1SMVpMUzMwSFRocXI2ZHE3c2JyT3dVbG1tbXVyenBxVWo1?oc=5",
+      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -192,6 +174,24 @@ window.LUMINO_DATA = {
       "date": "2026.12.04",
       "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "東京新聞",
+      "cat": "Art",
+      "date": "2026.12.04",
+      "title": "和紙使った「宇宙」作品など披露 照明デザイナー石井さん親子 パリの展示会プロデュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRGFNTUphQzZtQTYwcjI0WE9SSUhIZndwaEFLZGdTbDQ0VUJmeExJTjJZUXBWUW5xUVNKSHphUl9kenFqZXp4VEZZRUw1Nm00SjZJ?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "AXIS",
+      "cat": "Art",
+      "date": "2026.12.04",
+      "title": "内田繁が手がけた貴重な照明を展示 展覧会「Three Tenderly」開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qLWxocEV6ZGFmYTFVM0pkX0VYcE0yZGw4N1BmNzg0QjdWYzc3MjZPVm1razlUdTNidS1SMVpMUzMwSFRocXI2ZHE3c2JyT3dVbG1tbXVyenBxVWo1?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -214,11 +214,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "日テレNEWS NNN",
+      "source": "西日本新聞me",
       "cat": "Art",
       "date": "2026.12.04",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
+      "title": "九博、より美しく鮮明に 特別展示室の照明LEDに",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU0pCN0JlcTcxZ0RHTmloQmRxOXBxVW8tWTRaWGliNS1pZ2g4VUVwZElFWm42eDEzd0tSRTloNDBJc2ZTekhCWEwtTVRpY2d5NG5mSVp3?oc=5",
       "excerpt": "",
       "today": true
     },
