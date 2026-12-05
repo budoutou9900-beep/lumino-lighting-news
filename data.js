@@ -1,150 +1,209 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.04  17:39",
+  "fetchedAt": "2026.12.05  00:31",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "美術館・アート情報": {
+    "PR TIMES": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
+    },
+    "中日新聞Web": {
+      "bg": "rgba(167,139,250,0.16)",
+      "fg": "#b79cf7"
     },
     "ADF Web Magazine": {
-      "bg": "rgba(167,139,250,0.16)",
-      "fg": "#b79cf7"
-    },
-    "大林組": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "やしおん": {
+    "デザイン情報サイト[JDN]": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
-    },
-    "モダンリビング デジタル": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
-    },
-    "美術展ナビ": {
-      "bg": "rgba(255,170,120,0.15)",
-      "fg": "#ffaa78"
-    },
-    "ELLE": {
-      "bg": "rgba(247,195,86,0.14)",
-      "fg": "#f5c560"
-    },
-    "産経ニュース": {
-      "bg": "rgba(79,209,197,0.14)",
-      "fg": "#5bd6c9"
     },
     "AXIS": {
-      "bg": "rgba(167,139,250,0.16)",
-      "fg": "#b79cf7"
-    },
-    "東京新聞": {
-      "bg": "rgba(110,231,168,0.14)",
-      "fg": "#74e6a6"
-    },
-    "新建ハウジング": {
-      "bg": "rgba(246,165,176,0.15)",
-      "fg": "#f3a3ae"
-    },
-    "pronews.com": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "西日本新聞me": {
+    "産経ニュース": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "大光電機": {
+    "モダンリビング デジタル": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "シリウスライティングオフィス": {
+    "装苑ONLINE": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "LPA": {
+    "大林組": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "YAMAGIWA": {
+    "axismag.jp": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "DNライティング": {
+    "美術展ナビ": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "岩崎電気": {
+    "ELLE": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "遠藤照明": {
+    "大光電機": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
+    },
+    "シリウスライティングオフィス": {
+      "bg": "rgba(247,195,86,0.14)",
+      "fg": "#f5c560"
+    },
+    "LPA": {
+      "bg": "rgba(79,209,197,0.14)",
+      "fg": "#5bd6c9"
+    },
+    "YAMAGIWA": {
+      "bg": "rgba(167,139,250,0.16)",
+      "fg": "#b79cf7"
+    },
+    "DNライティング": {
+      "bg": "rgba(110,231,168,0.14)",
+      "fg": "#74e6a6"
+    },
+    "岩崎電気": {
+      "bg": "rgba(246,165,176,0.15)",
+      "fg": "#f3a3ae"
+    },
+    "遠藤照明": {
+      "bg": "rgba(140,180,255,0.15)",
+      "fg": "#9cbcff"
     }
   },
   "articles": [
     {
       "source": "マイナビニュース",
       "cat": "Architecture",
-      "date": "2026.12.04",
+      "date": "2026.12.05",
       "title": "東京都・武蔵野美術大でエットレ・ソットサスがデザインした照明を展示",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43R3dnekxJVnV1RlY1TFl3NnVScVp1U09Md0lUQWF3OGhHQVZaaXYzaUVRc3g3cXpZSElMS1VqSWxpRGtNNDdlaDVxWmNGcF9ubnltM19oVU1XcURmOTYtY0pWaWo?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "美術館・アート情報",
+      "source": "PR TIMES",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "SHISEIDO THE STORE WINDOW GALLERY SAKURA SEASON 東松照明氏による桜のインスタレーション さくら 桜 サクラ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbWZhQUtMYkxvbnFCUzV0cklvam5YMENzZFQzS01EYUZRNGpWQmcxWTd3MUVkSmJ6ck9kR0NRQjZJU002NkIxY2IxbEx5Ujc5RDdoYnRQZ3pKVWFnSEhUV2N1d0s2dEdHWUE?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "最適な照明、光をつくり出す：岡安泉",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZbGZnX25IRmpBNTAxWWl4ajZKNk9XdkducTlQS2pSUVJaQjJPQTZPNGpmbjRyOXJ2eVllTWN3RnN5U1l2VzFETkprR3hlX1g0bWliUWdlV005TG5OVkFR?oc=5",
+      "date": "2026.12.05",
+      "title": "国際的な照明デザインアワード「LIT LIGHTING DESIGN AWARDS 2024」にて\"The Creation\"が最優秀賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZl9oNk8wUlVjcUxsOUMyTmxWWnVCS0RLeTlLaEw3MEptam5xT2hTWFFNS0Z4UHpZSXR3NEFIZHN4UTVzU0UwbHB3QUs0aDJtVmdqQlljRzJ0MmpJcGR0WDJxeEhfWDhMa0E?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "中日新聞Web",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "光と影 ＳＦ的世界へ 「特殊照明作家」市川平さん セルフコラボ展",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RbVM0Nnp6NFZjcXBtUlQ1OXJLenZZdGp4S2QtZ2tNcnY4Wm9XY2dxaGlJSnBQMUxuTktYbEFvU0hXRjI3TmxHWmN1Y1FEU1dSU2dR?oc=5",
       "excerpt": "",
       "today": true
     },
     {
       "source": "ADF Web Magazine",
       "cat": "Art",
-      "date": "2026.12.04",
+      "date": "2026.12.05",
       "title": "照明アーティスト 松尾高弘が「The Creation」でLIT Lighting Design Awards 2024で受賞",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEdnaEh5NEU5T1VULUZHMXplZmJRLUV0cFVXUmh2MnJycXpQdHo2WUFlWGdzTWlUMUJlcVRTUmtWcERQX2xlWEloMGoxZXZsazJNWXh0eS1XUEV2TzVEVlQxMEJlNmRFeGRkcUFsWU53WE4zSnozVnIxRFE4dEtBdktMaWU3R3ZyU2JUYnVDV2FXSHdyVVJqMXdWTmRQaEJGVkxHTnZQNkdjQURIOG5lMFFGemxsTjZQWGRGNV9PUmo?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "大林組",
+      "source": "デザイン情報サイト[JDN]",
       "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
+      "date": "2026.12.05",
+      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "やしおん",
+      "source": "AXIS",
       "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
+      "date": "2026.12.05",
+      "title": "照明ブランド「Viabizzuno」日本初上陸 東京ショールームを2025年に開設",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83a2pvOFJoSy1FbHRKd2pmcGNJejlTbHlnZmVPTmltX1pJV0lHdWFwandTaS15RU5XTTFtRDhHc2lVaUVfOUlWSWx3c19sQ0F4Vktjc0hONFNpVEFC?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "産経ニュース",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "デザイン情報サイト[JDN]",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
       "excerpt": "",
       "today": true
     },
     {
       "source": "モダンリビング デジタル",
       "cat": "Architecture",
-      "date": "2026.12.04",
+      "date": "2026.12.05",
       "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
       "excerpt": "",
       "today": true
     },
     {
+      "source": "装苑ONLINE",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "ガラス作家 和田朋子の初の照明作品が展示される個展「Abode of Dreams」が開催！",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2c3JRS0oxbW9Eb212MVdqS3pJM0QzV3FaTFJzeWhBd2ZfSjdPcFZUdWRVWGRqR1RMQ2VUQ2ZtQ3dhdTJVdW1iNGRuQ05VR1N6cm8xMFF3?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "大林組",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "axismag.jp",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "インテリアデザイナー・袴田広基による 照明ブランド「STUDIO ROW」が展示会を開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FTWQ4RHhnUEptV2VDVUM1VnM5eEpxWUlreF9MajNUTm54T3h1aHZqSVhvZU9aTXg4LWthcV9NanAxWkdkai0tQU5TQm83cG5sdm5ZRWtHbkhDNTR3?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "美術展ナビ",
       "cat": "Architecture",
-      "date": "2026.12.04",
+      "date": "2026.12.05",
       "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
       "excerpt": "",
@@ -153,72 +212,9 @@ window.LUMINO_DATA = {
     {
       "source": "ELLE",
       "cat": "Art",
-      "date": "2026.12.04",
+      "date": "2026.12.05",
       "title": "アクタス・横浜店にて、照明の大展示会「101灯のあかり展」開催中",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3Rad0ZjTUpRdVdyTzJ5Y2V3bjI2emQzTVZFQVlIdUVpQlV5cDNmQm5ZMVkzdEdpRUVDYU93QUllUGNrLWZQekE4bEVNLTdGck5nZ01lMmFMbWdodjhpOUZveE1lUEcxaTVlTXRubUdLN0hRdWt5WjI3VjMzWmhsNklWRF9OcnlWRGdKa1BQdms0cmk2ZHc?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "産経ニュース",
-      "cat": "Art",
-      "date": "2026.12.04",
-      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Art",
-      "date": "2026.12.04",
-      "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "東京新聞",
-      "cat": "Art",
-      "date": "2026.12.04",
-      "title": "和紙使った「宇宙」作品など披露 照明デザイナー石井さん親子 パリの展示会プロデュース",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRGFNTUphQzZtQTYwcjI0WE9SSUhIZndwaEFLZGdTbDQ0VUJmeExJTjJZUXBWUW5xUVNKSHphUl9kenFqZXp4VEZZRUw1Nm00SjZJ?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Art",
-      "date": "2026.12.04",
-      "title": "内田繁が手がけた貴重な照明を展示 展覧会「Three Tenderly」開催",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qLWxocEV6ZGFmYTFVM0pkX0VYcE0yZGw4N1BmNzg0QjdWYzc3MjZPVm1razlUdTNidS1SMVpMUzMwSFRocXI2ZHE3c2JyT3dVbG1tbXVyenBxVWo1?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "新建ハウジング",
-      "cat": "Architecture",
-      "date": "2026.12.04",
-      "title": "F.L.ライトの照明「タリアセン」のオマージュ作品を展示販売",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTkMzaUw5dWRDQ0tDOUltbWYzam5uYWdEMmV2QlF1YlZILXR4WHRaUG1Nb2tLRkFPY2RUbnF4VTNPUU83aXZXNmkwY2NSYU13MXc?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "pronews.com",
-      "cat": "Technology",
-      "date": "2026.12.04",
-      "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "西日本新聞me",
-      "cat": "Art",
-      "date": "2026.12.04",
-      "title": "九博、より美しく鮮明に 特別展示室の照明LEDに",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU0pCN0JlcTcxZ0RHTmloQmRxOXBxVW8tWTRaWGliNS1pZ2g4VUVwZElFWm42eDEzd0tSRTloNDBJc2ZTekhCWEwtTVRpY2d5NG5mSVp3?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -231,7 +227,7 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/bf9d2b0d8e5f9003.jpg",
       "remoteThumbnailUrl": "https://www2.lighting-daiko.co.jp/case/common/img/public_thumb362.jpg",
-      "today": true
+      "today": false
     },
     {
       "source": "シリウスライティングオフィス",
@@ -485,15 +481,6 @@ window.LUMINO_DATA = {
       "date": "2026.10.23",
       "title": "PHPの脆弱性対応に伴う当社Webサイトの一部サービス再開のお知らせ",
       "url": "https://www2.lighting-daiko.co.jp/topics/pdf.cgi?id=623",
-      "excerpt": "",
-      "today": false
-    },
-    {
-      "source": "大光電機",
-      "cat": "Technology",
-      "date": "2026.10.21",
-      "title": "PHPの脆弱性対応に伴う当社Webサイトの一部サービスの一時停止について",
-      "url": "https://www2.lighting-daiko.co.jp/topics/pdf.cgi?id=622",
       "excerpt": "",
       "today": false
     }
