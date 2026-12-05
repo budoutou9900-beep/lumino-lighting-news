@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.05  17:41",
+  "fetchedAt": "2026.12.05  23:44",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -17,73 +17,69 @@ window.LUMINO_DATA = {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "やしおん": {
+    "モダンリビング デジタル": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
-    },
-    "デザイン情報サイト[JDN]": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
-    },
-    "AXIS": {
-      "bg": "rgba(255,170,120,0.15)",
-      "fg": "#ffaa78"
-    },
-    "産経ニュース": {
-      "bg": "rgba(247,195,86,0.14)",
-      "fg": "#f5c560"
-    },
-    "モダンリビング デジタル": {
-      "bg": "rgba(79,209,197,0.14)",
-      "fg": "#5bd6c9"
     },
     "装苑ONLINE": {
-      "bg": "rgba(167,139,250,0.16)",
-      "fg": "#b79cf7"
-    },
-    "大林組": {
-      "bg": "rgba(110,231,168,0.14)",
-      "fg": "#74e6a6"
-    },
-    "axismag.jp": {
-      "bg": "rgba(246,165,176,0.15)",
-      "fg": "#f3a3ae"
-    },
-    "美術展ナビ": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "Newscast.jp": {
+    "大林組": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "大光電機": {
+    "axismag.jp": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "シリウスライティングオフィス": {
+    "西日本新聞me": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "LPA": {
+    "Newscast.jp": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "YAMAGIWA": {
+    "美術展ナビ": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "DNライティング": {
+    "産経ニュース": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "岩崎電気": {
+    "AXIS": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "遠藤照明": {
+    "大光電機": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
+    },
+    "シリウスライティングオフィス": {
+      "bg": "rgba(247,195,86,0.14)",
+      "fg": "#f5c560"
+    },
+    "LPA": {
+      "bg": "rgba(79,209,197,0.14)",
+      "fg": "#5bd6c9"
+    },
+    "YAMAGIWA": {
+      "bg": "rgba(167,139,250,0.16)",
+      "fg": "#b79cf7"
+    },
+    "DNライティング": {
+      "bg": "rgba(110,231,168,0.14)",
+      "fg": "#74e6a6"
+    },
+    "岩崎電気": {
+      "bg": "rgba(246,165,176,0.15)",
+      "fg": "#f3a3ae"
+    },
+    "遠藤照明": {
+      "bg": "rgba(140,180,255,0.15)",
+      "fg": "#9cbcff"
     }
   },
   "articles": [
@@ -133,47 +129,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "やしおん",
-      "cat": "Architecture",
-      "date": "2026.12.05",
-      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
-      "date": "2026.12.05",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Architecture",
-      "date": "2026.12.05",
-      "title": "照明ブランド「Viabizzuno」日本初上陸 東京ショールームを2025年に開設",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83a2pvOFJoSy1FbHRKd2pmcGNJejlTbHlnZmVPTmltX1pJV0lHdWFwandTaS15RU5XTTFtRDhHc2lVaUVfOUlWSWx3c19sQ0F4Vktjc0hONFNpVEFC?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "産経ニュース",
-      "cat": "Art",
-      "date": "2026.12.05",
-      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "モダンリビング デジタル",
       "cat": "Architecture",
       "date": "2026.12.05",
-      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "title": "【インタビューも！】「北欧のあかり展」が開催！ルイスポールセン、レ・クリント、アルテックら名作照明が集結",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mX1VZaW1nZVAwWjk1aDk2cHhQdEYxMGZSbGxfa3B3S0U0cTd0ODVfeXRqekxCNExoRGQ2Z19NUUFtRDBiQVZSa3Y4SHJJdXhBNVRiM0NGa1RjLTZpcjc3YzJ2dFAzemNKVzlTLUVLNXc0T0xTTTk2MXluZw?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -205,11 +165,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "美術展ナビ",
-      "cat": "Architecture",
+      "source": "西日本新聞me",
+      "cat": "Art",
       "date": "2026.12.05",
-      "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
+      "title": "九博、より美しく鮮明に 特別展示室の照明LEDに",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU0pCN0JlcTcxZ0RHTmloQmRxOXBxVW8tWTRaWGliNS1pZ2g4VUVwZElFWm42eDEzd0tSRTloNDBJc2ZTekhCWEwtTVRpY2d5NG5mSVp3?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -219,6 +179,42 @@ window.LUMINO_DATA = {
       "date": "2026.12.05",
       "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "美術展ナビ",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "産経ニュース",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "モダンリビング デジタル",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "AXIS",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
       "excerpt": "",
       "today": true
     },
