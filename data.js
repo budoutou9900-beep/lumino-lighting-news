@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.05  00:31",
+  "fetchedAt": "2026.12.05  08:42",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -17,31 +17,31 @@ window.LUMINO_DATA = {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "デザイン情報サイト[JDN]": {
+    "AXIS": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "AXIS": {
+    "モダンリビング デジタル": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "産経ニュース": {
+    "装苑ONLINE": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "モダンリビング デジタル": {
+    "大林組": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "装苑ONLINE": {
+    "axismag.jp": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "大林組": {
+    "西日本新聞me": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "axismag.jp": {
+    "Newscast.jp": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
@@ -49,7 +49,7 @@ window.LUMINO_DATA = {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "ELLE": {
+    "産経ニュース": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -129,15 +129,6 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
-      "date": "2026.12.05",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "AXIS",
       "cat": "Architecture",
       "date": "2026.12.05",
@@ -147,29 +138,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "産経ニュース",
-      "cat": "Art",
-      "date": "2026.12.05",
-      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
-      "date": "2026.12.05",
-      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "モダンリビング デジタル",
       "cat": "Architecture",
       "date": "2026.12.05",
-      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "title": "【インタビューも！】「北欧のあかり展」が開催！ルイスポールセン、レ・クリント、アルテックら名作照明が集結",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mX1VZaW1nZVAwWjk1aDk2cHhQdEYxMGZSbGxfa3B3S0U0cTd0ODVfeXRqekxCNExoRGQ2Z19NUUFtRDBiQVZSa3Y4SHJJdXhBNVRiM0NGa1RjLTZpcjc3YzJ2dFAzemNKVzlTLUVLNXc0T0xTTTk2MXluZw?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -201,6 +174,24 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "西日本新聞me",
+      "cat": "Art",
+      "date": "2026.12.05",
+      "title": "九博、より美しく鮮明に 特別展示室の照明LEDに",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU0pCN0JlcTcxZ0RHTmloQmRxOXBxVW8tWTRaWGliNS1pZ2g4VUVwZElFWm42eDEzd0tSRTloNDBJc2ZTekhCWEwtTVRpY2d5NG5mSVp3?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "Newscast.jp",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2026.12.05",
@@ -210,11 +201,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "ELLE",
+      "source": "産経ニュース",
       "cat": "Art",
       "date": "2026.12.05",
-      "title": "アクタス・横浜店にて、照明の大展示会「101灯のあかり展」開催中",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3Rad0ZjTUpRdVdyTzJ5Y2V3bjI2emQzTVZFQVlIdUVpQlV5cDNmQm5ZMVkzdEdpRUVDYU93QUllUGNrLWZQekE4bEVNLTdGck5nZ01lMmFMbWdodjhpOUZveE1lUEcxaTVlTXRubUdLN0hRdWt5WjI3VjMzWmhsNklWRF9OcnlWRGdKa1BQdms0cmk2ZHc?oc=5",
+      "title": "「インテリアのパリコレ」の照明を特別展示 今年も石井親子がプロデュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jelN4aTJReUZxTjhlTFdlZy1kM3hIN2JjMHNSQ3hDc0dUX3pXX2VaTE5ZVFREZ0E4cGN0ZUVIemdxNV9nNlRUWnFPTmhlMXJOYWpXS3NrZXRlY2cxNXhTWDVUMjhjaHdtRmVfUmJVOVlkSFZ0V1E?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "モダンリビング デジタル",
+      "cat": "Architecture",
+      "date": "2026.12.05",
+      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
       "excerpt": "",
       "today": true
     },
