@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.06  15:03",
+  "fetchedAt": "2026.12.06  22:35",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -25,31 +25,31 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "装苑ONLINE": {
+    "axismag.jp": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "axismag.jp": {
+    "装苑ONLINE": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "モダンリビング デジタル": {
+    "デザイン情報サイト[JDN]": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "大林組": {
+    "モダンリビング デジタル": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "ELLE": {
+    "大林組": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "美術展ナビ": {
+    "Newscast.jp": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "Newscast.jp": {
+    "美術展ナビ": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -151,6 +151,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "axismag.jp",
+      "cat": "Art",
+      "date": "2026.12.06",
+      "title": "インテリアデザイナー・袴田広基による 照明ブランド「STUDIO ROW」が展示会を開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FTWQ4RHhnUEptV2VDVUM1VnM5eEpxWUlreF9MajNUTm54T3h1aHZqSVhvZU9aTXg4LWthcV9NanAxWkdkai0tQU5TQm83cG5sdm5ZRWtHbkhDNTR3?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "装苑ONLINE",
       "cat": "Art",
       "date": "2026.12.06",
@@ -160,11 +169,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "axismag.jp",
-      "cat": "Art",
+      "source": "デザイン情報サイト[JDN]",
+      "cat": "Architecture",
       "date": "2026.12.06",
-      "title": "インテリアデザイナー・袴田広基による 照明ブランド「STUDIO ROW」が展示会を開催",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FTWQ4RHhnUEptV2VDVUM1VnM5eEpxWUlreF9MajNUTm54T3h1aHZqSVhvZU9aTXg4LWthcV9NanAxWkdkai0tQU5TQm83cG5sdm5ZRWtHbkhDNTR3?oc=5",
+      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -187,11 +196,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "ELLE",
-      "cat": "Art",
+      "source": "Newscast.jp",
+      "cat": "Architecture",
       "date": "2026.12.06",
-      "title": "アクタス・横浜店にて、照明の大展示会「101灯のあかり展」開催中",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3Rad0ZjTUpRdVdyTzJ5Y2V3bjI2emQzTVZFQVlIdUVpQlV5cDNmQm5ZMVkzdEdpRUVDYU93QUllUGNrLWZQekE4bEVNLTdGck5nZ01lMmFMbWdodjhpOUZveE1lUEcxaTVlTXRubUdLN0hRdWt5WjI3VjMzWmhsNklWRF9OcnlWRGdKa1BQdms0cmk2ZHc?oc=5",
+      "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -201,15 +210,6 @@ window.LUMINO_DATA = {
       "date": "2026.12.06",
       "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "Newscast.jp",
-      "cat": "Architecture",
-      "date": "2026.12.06",
-      "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
       "excerpt": "",
       "today": true
     },
