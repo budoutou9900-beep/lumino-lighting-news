@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.08  03:56",
+  "fetchedAt": "2026.12.08  15:10",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -17,11 +17,39 @@ window.LUMINO_DATA = {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "デザイン情報サイト[JDN]": {
+    "福井新聞社": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "やしおん": {
+    "モダンリビング デジタル": {
+      "bg": "rgba(140,180,255,0.15)",
+      "fg": "#9cbcff"
+    },
+    "装苑ONLINE": {
+      "bg": "rgba(255,170,120,0.15)",
+      "fg": "#ffaa78"
+    },
+    "大林組": {
+      "bg": "rgba(247,195,86,0.14)",
+      "fg": "#f5c560"
+    },
+    "Newscast.jp": {
+      "bg": "rgba(79,209,197,0.14)",
+      "fg": "#5bd6c9"
+    },
+    "TBS NEWS DIG": {
+      "bg": "rgba(167,139,250,0.16)",
+      "fg": "#b79cf7"
+    },
+    "仙台経済新聞": {
+      "bg": "rgba(110,231,168,0.14)",
+      "fg": "#74e6a6"
+    },
+    "西日本新聞me": {
+      "bg": "rgba(246,165,176,0.15)",
+      "fg": "#f3a3ae"
+    },
+    "美術展ナビ": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -29,57 +57,33 @@ window.LUMINO_DATA = {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "装苑ONLINE": {
+    "シリウスライティングオフィス": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
-    },
-    "モダンリビング デジタル": {
-      "bg": "rgba(79,209,197,0.14)",
-      "fg": "#5bd6c9"
-    },
-    "大林組": {
-      "bg": "rgba(167,139,250,0.16)",
-      "fg": "#b79cf7"
-    },
-    "Newscast.jp": {
-      "bg": "rgba(110,231,168,0.14)",
-      "fg": "#74e6a6"
-    },
-    "美術展ナビ": {
-      "bg": "rgba(246,165,176,0.15)",
-      "fg": "#f3a3ae"
-    },
-    "TBS NEWS DIG": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
     },
     "岩崎電気": {
-      "bg": "rgba(255,170,120,0.15)",
-      "fg": "#ffaa78"
-    },
-    "大光電機": {
-      "bg": "rgba(247,195,86,0.14)",
-      "fg": "#f5c560"
-    },
-    "シリウスライティングオフィス": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "LPA": {
+    "大光電機": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "YAMAGIWA": {
+    "LPA": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "DNライティング": {
+    "YAMAGIWA": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "遠藤照明": {
+    "DNライティング": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
+    },
+    "遠藤照明": {
+      "bg": "rgba(255,170,120,0.15)",
+      "fg": "#ffaa78"
     }
   },
   "articles": [
@@ -129,29 +133,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
+      "source": "福井新聞社",
+      "cat": "Art",
       "date": "2026.12.08",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
+      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "やしおん",
+      "source": "モダンリビング デジタル",
       "cat": "Architecture",
       "date": "2026.12.08",
-      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Architecture",
-      "date": "2026.12.08",
-      "title": "照明ブランド「Viabizzuno」日本初上陸 東京ショールームを2025年に開設",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83a2pvOFJoSy1FbHRKd2pmcGNJejlTbHlnZmVPTmltX1pJV0lHdWFwandTaS15RU5XTTFtRDhHc2lVaUVfOUlWSWx3c19sQ0F4Vktjc0hONFNpVEFC?oc=5",
+      "title": "【インタビューも！】「北欧のあかり展」が開催！ルイスポールセン、レ・クリント、アルテックら名作照明が集結",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mX1VZaW1nZVAwWjk1aDk2cHhQdEYxMGZSbGxfa3B3S0U0cTd0ODVfeXRqekxCNExoRGQ2Z19NUUFtRDBiQVZSa3Y4SHJJdXhBNVRiM0NGa1RjLTZpcjc3YzJ2dFAzemNKVzlTLUVLNXc0T0xTTTk2MXluZw?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -161,24 +156,6 @@ window.LUMINO_DATA = {
       "date": "2026.12.08",
       "title": "ガラス作家 和田朋子の初の照明作品が展示される個展「Abode of Dreams」が開催！",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2c3JRS0oxbW9Eb212MVdqS3pJM0QzV3FaTFJzeWhBd2ZfSjdPcFZUdWRVWGRqR1RMQ2VUQ2ZtQ3dhdTJVdW1iNGRuQ05VR1N6cm8xMFF3?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
-      "date": "2026.12.08",
-      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "モダンリビング デジタル",
-      "cat": "Architecture",
-      "date": "2026.12.08",
-      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -201,6 +178,33 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "TBS NEWS DIG",
+      "cat": "Architecture",
+      "date": "2026.12.08",
+      "title": "アニメのキャラクターや花など 170点を超える手作り照明 土器などあかりの歴史を学べる展示も 山梨・春日居郷土館",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbmIzRF9NalFwNkRtU012eDQ2b2hxaUZ6bWI1bFhfLTl2b3dfdjE1XzhXcGlWTUtkT1dnekNGZjJzdGFxMEZVYjNPcjEwbGhCdFpSclBKUmVfN1lfTl92RnhfT3RyN28?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "仙台経済新聞",
+      "cat": "Art",
+      "date": "2026.12.08",
+      "title": "仙台うみの杜水族館で恒例のホタル特別展示 照明を変え昼と夜の様子を再現",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zS2tyY2ZJeWlBYjRMVHlGbFltbW5EcTJ4M0drcWh4Zk5iVE1XM2p2VXdFdktralV2ejBYMGZqYTZuSzYwbmRCTUR6bTJFeVF1NkE?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "西日本新聞me",
+      "cat": "Art",
+      "date": "2026.12.08",
+      "title": "九博、より美しく鮮明に 特別展示室の照明LEDに",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU0pCN0JlcTcxZ0RHTmloQmRxOXBxVW8tWTRaWGliNS1pZ2g4VUVwZElFWm42eDEzd0tSRTloNDBJc2ZTekhCWEwtTVRpY2d5NG5mSVp3?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2026.12.08",
@@ -210,11 +214,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "TBS NEWS DIG",
+      "source": "AXIS",
+      "cat": "Art",
+      "date": "2026.12.08",
+      "title": "内田繁が手がけた貴重な照明を展示 展覧会「Three Tenderly」開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qLWxocEV6ZGFmYTFVM0pkX0VYcE0yZGw4N1BmNzg0QjdWYzc3MjZPVm1razlUdTNidS1SMVpMUzMwSFRocXI2ZHE3c2JyT3dVbG1tbXVyenBxVWo1?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "シリウスライティングオフィス",
       "cat": "Architecture",
       "date": "2026.12.08",
-      "title": "アニメのキャラクターや花など 170点を超える手作り照明 土器などあかりの歴史を学べる展示も 山梨・春日居郷土館",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbmIzRF9NalFwNkRtU012eDQ2b2hxaUZ6bWI1bFhfLTl2b3dfdjE1XzhXcGlWTUtkT1dnekNGZjJzdGFxMEZVYjNPcjEwbGhCdFpSclBKUmVfN1lfTl92RnhfT3RyN28?oc=5",
+      "title": "年末年始営業のご案内",
+      "url": "https://www.sirius-ltg.com/news/%e6%9c%aa%e5%88%86%e9%a1%9e/1483/",
       "excerpt": "",
       "today": true
     },
