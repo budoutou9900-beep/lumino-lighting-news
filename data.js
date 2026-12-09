@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.09  01:36",
+  "fetchedAt": "2026.12.09  14:06",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -17,39 +17,39 @@ window.LUMINO_DATA = {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "LIVERARY": {
+    "PRONEWS": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "TBS NEWS DIG": {
+    "AGARA 紀伊民報": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "AXIS": {
+    "月刊「事業構想」オンライン": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "デザイン情報サイト[JDN]": {
+    "Panasonic Newsroom Global": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "装苑ONLINE": {
+    "日経クロステック": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "大林組": {
+    "ktv.jp": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "Newscast.jp": {
+    "アイリスオーヤマ株式会社": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "モダンリビング デジタル": {
+    "琉球新報デジタル": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "美術展ナビ": {
+    "デイリースポーツ": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -129,92 +129,92 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "LIVERARY",
-      "cat": "Art",
+      "source": "PRONEWS",
+      "cat": "Technology",
       "date": "2026.12.09",
-      "title": "世界中から注目される魅惑の照明「Tom Dixon」の展示会イベントが、名古屋市名東区のショールーム・Elightingにて開催。ボンタイン珈琲、In This Flavorの出店、DJ、トークイベントも多数。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tMWdIQ2VZaFRHTlJFaTAweDV1ajJvelRkS1d2ekFoT2thS1dKdExqZWFUNTNuaEpTNVhNM05zTTI3TTlvcDl4UnN4MERsX2lPNTNRSG1vX3Jsdw?oc=5",
+      "title": "照明部門発表。優れた出力と色再現性を両立した画期的な新製品登場",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtTEZrNEZGMHNEX1dlVExGcnVJakhkRThvRmcwekxzWHF0MllzeTQ3YnhIY2p3Y0xoM2h5eUpnUmxianU5N1ktMHk3bzdtMFdmcEFSVk8zS1poVmt6elBjb2o2V28?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "TBS NEWS DIG",
+      "source": "AGARA 紀伊民報",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "アニメのキャラクターや花など 170点を超える手作り照明 土器などあかりの歴史を学べる展示も 山梨・春日居郷土館",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbmIzRF9NalFwNkRtU012eDQ2b2hxaUZ6bWI1bFhfLTl2b3dfdjE1XzhXcGlWTUtkT1dnekNGZjJzdGFxMEZVYjNPcjEwbGhCdFpSclBKUmVfN1lfTl92RnhfT3RyN28?oc=5",
+      "title": "県高校照明コンクールで金賞 田辺工業の小倉君",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tQ09Ja0RueHRwTXpqNDB0MWg3THd6MTlaV21oSE9CVHJXTFZKWVdtS1Zkc2h5aW9LdHNmMmtzT3dGQ2hKSmpyanBoWkpiVms?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "AXIS",
+      "source": "月刊「事業構想」オンライン",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "照明ブランド「Viabizzuno」日本初上陸 東京ショールームを2025年に開設",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83a2pvOFJoSy1FbHRKd2pmcGNJejlTbHlnZmVPTmltX1pJV0lHdWFwandTaS15RU5XTTFtRDhHc2lVaUVfOUlWSWx3c19sQ0F4Vktjc0hONFNpVEFC?oc=5",
+      "title": "FKK 防災向け蓄光LEDライトで近畿経済産業局長賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX084cm5HVFRzTDd4dEdVZ3AwUXBrLTEyZWdHS0ZLM1JCTVo1VXZ4MTdoYXExaWtyajhFVzMzd1NyNHRrSkZXQ0lhd2F5UFM4eDI4b2dEME9JMVF0TWkzajZ0dHV3U1cyM2F0d2FpWHRxcG9JQldrdzlpZmNOQm5WS05SbzZEZw?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
+      "source": "Panasonic Newsroom Global",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
+      "title": "「横浜シンフォステージ」の照明設計が「2025 IES Illumination Awards」で「Award of Merit」を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BSVZYakl0YnEyek4wejFIT0hyR1k5TkFpWXVjMVlkck4zNnFVQkdoZENEd3pyT2o0NUZwdE5JYTVGV1pWa19URi0tU3V4NE9nUFZwNTdn?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
+      "source": "日経クロステック",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
+      "title": "グランプリに飯野ビルなど、省エネ照明デザイン賞",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sRUttS1dfbm9TMmdkX3lqMkRzMGZZR2dCTHNDYmFvYllldG90U0NNYldja3RQOWVVazN3bDM2ajVBcmV1WVQ2Q0VyN2x3b3hPOUg2MXlKalJaZEh1RDNzNHF0bm5IdUl1ZlR0RjlJSmpoaHVB?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "装苑ONLINE",
-      "cat": "Art",
-      "date": "2026.12.09",
-      "title": "ガラス作家 和田朋子の初の照明作品が展示される個展「Abode of Dreams」が開催！",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2c3JRS0oxbW9Eb212MVdqS3pJM0QzV3FaTFJzeWhBd2ZfSjdPcFZUdWRVWGRqR1RMQ2VUQ2ZtQ3dhdTJVdW1iNGRuQ05VR1N6cm8xMFF3?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "大林組",
+      "source": "ktv.jp",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
+      "title": "当社が開発した新クロマキー技術「ニジクロ」が日本照明家協会賞テレビ部門 技術賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zS002MWI5UmFYc080Z0d0QWx5M3Zrd1VPZ3JrQkpXbkRvamxsWTNTV1BrdTVoUjhJU3diQzhYQzVER1hpR3NOSHR3cXNnR3BVeWFfVk14YWRxUQ?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "Newscast.jp",
+      "source": "アイリスオーヤマ株式会社",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "“体感型照明”東京墨田区のショールーム 「ライティング・コア東京」が5月22日リニューアルOPEN！",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wdEhyTVNFOWxpZVo5VURvMHNLZW50WkFXUFpFb2VZRkZfZnF3N25LbWVyR3lNMk5wTzd0S0cwQkFoLXBnQm5n?oc=5",
+      "title": "「LED交換キット」が2021年度省エネ大賞を受賞！既設の照明器具を活かしてLEDにリニューアル｜ビジネス用語｜LED事業",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xWHEzZWo0dUpVdFRRYlVhN0hPOGNtSlZLVjBSWnMyNG9qSGxjdDNzZlpiMElySnJEUmZrSGFHa1ZxaTJhcmYycVEwV00yN1RmenlTVnpUZ0VJMFBKbmJ3WmFTUV92aDJVSlZic2NtYUl6clBUdVliSjktQQ?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "モダンリビング デジタル",
+      "source": "Panasonic Newsroom Global",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "title": "阪神甲子園球場のLED化で第41回日本照明賞を受賞 | 企業・法人向けソリューション | 製品・サービス | トピックス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RazZiYVhzOW8xcDdLTVhwTWt5bEZhNW02U0pTSU1OaC1DOGw2b2dJd0lNNmRsa3ZLbVdYODVDVkxEM1NoTmdnTzFiZlptSWJZd3VKdnJ3?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "美術展ナビ",
+      "source": "琉球新報デジタル",
       "cat": "Architecture",
       "date": "2026.12.09",
-      "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
+      "title": "「大家」に照明学会九州賞 夜の移ろい「楽しんで」 名護",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qb3c4ZUV4Nk9ZcEJONWNsX1NQYk9vcjNhTThKMnloS0FpQkFwWWxCRldCNFYxQlZGOEE2b0ZGbjExQTZpQnYyQkpiWWI3aVJCcVM4N0taa0dpUQ?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "デイリースポーツ",
+      "cat": "Architecture",
+      "date": "2026.12.09",
+      "title": "甲子園球場の照明が「第41回日本照明賞」受賞 ゲーム中のダイナミックな演出が選定理由に",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HZnBZbXJYRUVpTzAzRG5zemJYb09EcWdORXI5M1lWMXBrME9FTElVRFMyUU1OYWg1RzVueEEtN2xJMl9pa3loVTVPYlBWMFlrVk1BUFd1S1NmUkJOUEp2RENpNnJzMVRYRUE?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -298,8 +298,8 @@ window.LUMINO_DATA = {
       "title": "納入事例に「上本町NEW YOU歯科・矯正歯科」を追加しました。",
       "url": "https://www.dnlighting.co.jp/case/detail/198",
       "excerpt": "",
-      "thumbnailUrl": "images/news/6a0a664921a36b77.jpg",
-      "remoteThumbnailUrl": "https://www.dnlighting.co.jp/case/assets/media/case/198/newyou_10.jpg",
+      "thumbnailUrl": "images/news/72387dcf627e10ba.jpg",
+      "remoteThumbnailUrl": "https://www.dnlighting.co.jp/dcms_media/image/mega_menu_img01.jpg",
       "today": false
     },
     {
