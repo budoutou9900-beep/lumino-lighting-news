@@ -1,15 +1,15 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.17  11:25",
+  "fetchedAt": "2026.12.17  17:32",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "pronews.com": {
+    "PR TIMES": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "PR TIMES": {
+    "ぴあエンタメ情報": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
@@ -21,65 +21,61 @@ window.LUMINO_DATA = {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "福井新聞社": {
+    "調布経済新聞": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "千葉経済新聞": {
+    "アイリスオーヤマ株式会社": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "モダンリビング デジタル": {
+    "Panasonic Newsroom Global": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "デザイン情報サイト[JDN]": {
+    "Google ニュース": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "やしおん": {
+    "旅とおでかけ 鉄道チャンネル": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "大林組": {
+    "Newscast.jp": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "日テレNEWS NNN": {
+    "名城大学": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
-    },
-    "美術展ナビ": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
     },
     "シリウスライティングオフィス": {
+      "bg": "rgba(140,180,255,0.15)",
+      "fg": "#9cbcff"
+    },
+    "遠藤照明": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "遠藤照明": {
+    "大光電機": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "大光電機": {
+    "DNライティング": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "DNライティング": {
+    "YAMAGIWA": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "YAMAGIWA": {
+    "岩崎電気": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "岩崎電気": {
+    "LPA": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
-    },
-    "LPA": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
     }
   },
   "articles": [
@@ -89,15 +85,6 @@ window.LUMINO_DATA = {
       "date": "2026.12.17",
       "title": "東京都・武蔵野美術大でエットレ・ソットサスがデザインした照明を展示",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43R3dnekxJVnV1RlY1TFl3NnVScVp1U09Md0lUQWF3OGhHQVZaaXYzaUVRc3g3cXpZSElMS1VqSWxpRGtNNDdlaDVxWmNGcF9ubnltM19oVU1XcURmOTYtY0pWaWo?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "pronews.com",
-      "cat": "Architecture",
-      "date": "2026.12.17",
-      "title": "照明：酒井隆英[映像人ファイル2021] - PRONEWS : 動画制作のあらゆる情報が集まるトータルガイド",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VeVR6SEhscHdmTUdXYzhDRGIyMlZGNl9GUjlIczhoRFRyMmhBVG5DYXFqVklLbmdRcUhUYzVNX1UtNlF0ekZJQmtTOTIyMzNHZDkyLThHTkFwU2ZLNTdrNnBaQ2Y?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -120,6 +107,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "ぴあエンタメ情報",
+      "cat": "Art",
+      "date": "2026.12.17",
+      "title": "『イサム・ノグチ 発見の道』東京都美術館にて開催中 石彫作品や「あかり」などでその創作の足跡をたどる展覧会",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZX0VaYUxtczlqM1B6T2lBdGMwUzdMVkdUSGRpY2t3RTgzT2ZTRC1DMElnUDdPT2ZCZVV6eGpsSjVzM0xrV2R0MW5fc21LaUctZlpaZGRIT0pla2FNckJBenpLaGxfYklBMTd3N0hEYw?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "中日新聞Web",
       "cat": "Art",
       "date": "2026.12.17",
@@ -138,83 +134,83 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "福井新聞社",
-      "cat": "Art",
-      "date": "2026.12.17",
-      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "千葉経済新聞",
+      "source": "調布経済新聞",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "千葉のインテリアショップで照明器具展 北欧の照明ブランド150周年で",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uamI2cDlqN1owMmtmUm1MWFhiZWl1Y3VsdUhLbkJob2lPekV6M0dZMXg1MmVZVUpzVGtUTVlLTy1HZDRpMzdobVhnSWVWUE5k?oc=5",
+      "title": "照明賞「護られなかった者たちへ」のかげつよしさん",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sMk5RS0xnVzRqUjE1SEItMXl4UnZDaDFQbTRzSU1Xa1dNM05xYjk4X3AxUGozenRUaWZLU1I0ckZ2SHdESEF5c0tpREJVY1BUMVNJ?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "モダンリビング デジタル",
+      "source": "アイリスオーヤマ株式会社",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "title": "アイリスオーヤマ8年連続の受賞 高効率GX53ランプ交換型住宅照明シリーズ 2022年度 省エネ大賞受賞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VOFhZb0djZi1NM0o1LWFvUGRfaDVzT0Y0dTFlbm9HUU14bERIVGxXZTZaNVpBSl9ielJBNFNtVFpKN1d5SGNEa19tcjZqZF91SWx6Z3MtQkV5dGNmSXfSAWNBVV95cUxPUmtVWldOQnZYQUdFOE03S3k0S3ZHUGhGWThmY0RTRk4yaEZmSXdHa1lxZGZhVnk1ajk0VEFVWTQ0MU9yUUhRMWVYOXpQQXVla1F4V3YyR01wSVVnajFOUHhnT00?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
+      "source": "Panasonic Newsroom Global",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "\"和の照明\"を再定義する新ブランド「yomosugara」が、ミラノデザインウィーク2025で展示",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZURpaFpCUG9VMlI1QXlZd2JYa2ZfdU1KUkFVdW9OWmFDU2xWU203RS1ITHRZVXpwX3FoWTBVTVRGMUY1QXUyekRQNWEyUTl2emxwOF9VNnQxUUlBREE?oc=5",
+      "title": "「横浜シンフォステージ」の照明設計が「2025 IES Illumination Awards」で「Award of Merit」を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BSVZYakl0YnEyek4wejFIT0hyR1k5TkFpWXVjMVlkck4zNnFVQkdoZENEd3pyT2o0NUZwdE5JYTVGV1pWa19URi0tU3V4NE9nUFZwNTdn?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "やしおん",
+      "source": "Panasonic Newsroom Global",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
+      "title": "「横浜みなとみらいホール」の照明設計が「2023 IES Illumination Awards」で「Award of Merit」を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uaXlpY2E4WkZXT0JEZ2JQRng1a1pBX2tiLW12ZjJWMVlFeG9GTGVyVVZqeFZyaGU0dkpPMGZnZE1OXzFWQ3dUTUhWWjE3dXFyTGpadFBB?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "デザイン情報サイト[JDN]",
+      "source": "Google ニュース",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
+      "title": "ESRの物流施設2カ所が学会から「照明施設賞」受賞 - LOGI-BIZ online",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IRzFVS1ZBZFo1bE9hSzk3MGtYVVdacFd3RUt1SUxkMU1FcDdhWGFmVzFGV3BJSVZoNTJSU29OTDkybmppVm40QnJB?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "大林組",
+      "source": "旅とおでかけ 鉄道チャンネル",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
+      "title": "「ゆりかもめ新橋駅」が『照明普及賞』受賞 光の芸術に彩られ、利用者にも配慮した駅舎",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41S0JVM19ZZkhNeVVlZmw2UFhCV2c0d05KbE5xR1ZqV2U0NGtQMkNYYjBwRWJDVkdDQUNJUVpxNVVGUE1tYVBKdDZ3VXo?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "日テレNEWS NNN",
-      "cat": "Art",
-      "date": "2026.12.17",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "美術展ナビ",
+      "source": "アイリスオーヤマ株式会社",
       "cat": "Architecture",
       "date": "2026.12.17",
-      "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
+      "title": "アイリスオーヤマ、6年連続7度目の受賞 無線照明制御「LiCONEX（ライコネックス）システム」2020年度 省エネ大賞受賞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XTXg3M2h6VlN5cVRIX29aWG5LTzZlRHc4M0VEYm9MREpDUzVuNjFuYm5mVzJmVEtnMk5UeXhUbHgtTkc5OTctTDhRVVNrdEs2NTBvUzREbEM5R0VsaEHSAWNBVV95cUxQMV9mbThfVEJVd2x4MGtYN1c2WWNya0lUMHVsR0VESmlsNjFQam5EYjBnLV9yMWRfMzNPbHhLRmc0YzdTYlphVmtQbE5qSFNDa2hDVmtLNkxTRFg4T21zTXdjaGs?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "Newscast.jp",
+      "cat": "Architecture",
+      "date": "2026.12.17",
+      "title": "コイズミ照明の2製品が『2024年度グッドデザイン賞』を受賞 「arkia 屋外用スパイクスポットライト」 「Vanity Mirror DownLight Φ75」",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qSnJsYVl4YmZpbGNpcGZ6NWpUS0QxVkJFdkE5YkpHUE9za0lsVnZKbnV3ajJjVzBzZWRuY1JHOS1kSVZEZUk0?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "名城大学",
+      "cat": "Architecture",
+      "date": "2026.12.17",
+      "title": "トップページ／ニュース 天白キャンパス正門アプローチ、ナゴヤドーム前キャンパスの照明が照明普及賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sT2dueVpPdW1MQ3dPd1MwWGJtNFRtcmU3bGlKUXRDbWhvZ2RCRVBZSDF6dU1lcExBd0lvWjZQNC1LU0tsSkVnNDA4Y0hSWmRDb0lwMWhocGlsWEdZ?oc=5",
       "excerpt": "",
       "today": true
     },
