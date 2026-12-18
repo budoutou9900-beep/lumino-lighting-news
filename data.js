@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.18  07:39",
+  "fetchedAt": "2026.12.18  14:37",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -25,11 +25,11 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "福井新聞社": {
+    "AXIS": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "モダンリビング デジタル": {
+    "福井新聞社": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
@@ -37,43 +37,43 @@ window.LUMINO_DATA = {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "日テレNEWS NNN": {
+    "千葉経済新聞": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "やしおん": {
+    "モダンリビング デジタル": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "AXIS": {
+    "やしおん": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "BCN Retail": {
+    "日テレNEWS NNN": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "大光電機": {
+    "YAMAGIWA": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "岩崎電気": {
+    "大光電機": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "シリウスライティングオフィス": {
+    "岩崎電気": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "遠藤照明": {
+    "シリウスライティングオフィス": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "DNライティング": {
+    "遠藤照明": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "YAMAGIWA": {
+    "DNライティング": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
@@ -103,19 +103,19 @@ window.LUMINO_DATA = {
     },
     {
       "source": "PR TIMES",
-      "cat": "Architecture",
+      "cat": "Art",
       "date": "2026.12.18",
-      "title": "国際的な照明デザインアワード「LIT LIGHTING DESIGN AWARDS 2024」にて\"The Creation\"が最優秀賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZl9oNk8wUlVjcUxsOUMyTmxWWnVCS0RLeTlLaEw3MEptam5xT2hTWFFNS0Z4UHpZSXR3NEFIZHN4UTVzU0UwbHB3QUs0aDJtVmdqQlljRzJ0MmpJcGR0WDJxeEhfWDhMa0E?oc=5",
+      "title": "SHISEIDO THE STORE WINDOW GALLERY SAKURA SEASON 東松照明氏による桜のインスタレーション さくら 桜 サクラ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbWZhQUtMYkxvbnFCUzV0cklvam5YMENzZFQzS01EYUZRNGpWQmcxWTd3MUVkSmJ6ck9kR0NRQjZJU002NkIxY2IxbEx5Ujc5RDdoYnRQZ3pKVWFnSEhUV2N1d0s2dEdHWUE?oc=5",
       "excerpt": "",
       "today": true
     },
     {
       "source": "PR TIMES",
-      "cat": "Art",
+      "cat": "Architecture",
       "date": "2026.12.18",
-      "title": "SHISEIDO THE STORE WINDOW GALLERY SAKURA SEASON 東松照明氏による桜のインスタレーション さくら 桜 サクラ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbWZhQUtMYkxvbnFCUzV0cklvam5YMENzZFQzS01EYUZRNGpWQmcxWTd3MUVkSmJ6ck9kR0NRQjZJU002NkIxY2IxbEx5Ujc5RDdoYnRQZ3pKVWFnSEhUV2N1d0s2dEdHWUE?oc=5",
+      "title": "国際的な照明デザインアワード「LIT LIGHTING DESIGN AWARDS 2024」にて\"The Creation\"が最優秀賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZl9oNk8wUlVjcUxsOUMyTmxWWnVCS0RLeTlLaEw3MEptam5xT2hTWFFNS0Z4UHpZSXR3NEFIZHN4UTVzU0UwbHB3QUs0aDJtVmdqQlljRzJ0MmpJcGR0WDJxeEhfWDhMa0E?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -147,6 +147,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "AXIS",
+      "cat": "Architecture",
+      "date": "2026.12.18",
+      "title": "照明ブランド「Viabizzuno」日本初上陸 東京ショールームを2025年に開設",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83a2pvOFJoSy1FbHRKd2pmcGNJejlTbHlnZmVPTmltX1pJV0lHdWFwandTaS15RU5XTTFtRDhHc2lVaUVfOUlWSWx3c19sQ0F4Vktjc0hONFNpVEFC?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "福井新聞社",
       "cat": "Art",
       "date": "2026.12.18",
@@ -156,11 +165,38 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "デザイン情報サイト[JDN]",
+      "cat": "Architecture",
+      "date": "2026.12.18",
+      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "千葉経済新聞",
+      "cat": "Architecture",
+      "date": "2026.12.18",
+      "title": "千葉のインテリアショップで照明器具展 北欧の照明ブランド150周年で",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uamI2cDlqN1owMmtmUm1MWFhiZWl1Y3VsdUhLbkJob2lPekV6M0dZMXg1MmVZVUpzVGtUTVlLTy1HZDRpMzdobVhnSWVWUE5k?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "モダンリビング デジタル",
       "cat": "Architecture",
       "date": "2026.12.18",
       "title": "ヒュッゲな暮らしを体験！「北欧に学ぶ、夜を照らすあかり展」がTIMBER YARDで開催",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXJTSHBWdl9xSnViakhYOFZSODRyU180UEZEdHNPSHlMYmRvRWd6VEJPX2twTjVmUWRLRzROTUxnYnNBZFk3aUFPcnhnSjR6T1VuN25xcncxSll3VE1zTHhTeUswdTdBUmVxNVVaNGxXWjFwUFJPS1lab3FUVmJKbm1LVlcwdw?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "やしおん",
+      "cat": "Architecture",
+      "date": "2026.12.18",
+      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -183,39 +219,14 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "やしおん",
-      "cat": "Architecture",
+      "source": "YAMAGIWA",
+      "cat": "Technology",
       "date": "2026.12.18",
-      "title": "八潮発の特注照明メーカーY.S.M、表参道で新作展「BEHIND THE LIGHT Vol.2」開催",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94cWIxa2doVFRTRVRpNUwtdENnV1AzV242SDdTem45aUJCT09aemI4ckFuY2RXVE1YdlZDaWhvZzhwOWtW?oc=5",
+      "title": "建築・空間デザインプラットフォーム「TECTURE」への掲載を開始",
+      "url": "https://www.yamagiwa.co.jp/news/80704/",
       "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "デザイン情報サイト[JDN]",
-      "cat": "Architecture",
-      "date": "2026.12.18",
-      "title": "YAMAGIWAが2年ぶりにミラノデザインウィークに参加、ノリタケの展示で照明コレクションを公開",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZDBUYmZYMjktRzJ4cmlHQTNLb3Qwc083aXFmWk95RDZRM05DMk56ZGxNcVVWOFpDcndUS0FZMUZ6MGEtbWs4NHFWSnVjV19TOU85b3JHRjRsSmdfS0E?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Art",
-      "date": "2026.12.18",
-      "title": "内田繁が手がけた貴重な照明を展示 展覧会「Three Tenderly」開催",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qLWxocEV6ZGFmYTFVM0pkX0VYcE0yZGw4N1BmNzg0QjdWYzc3MjZPVm1razlUdTNidS1SMVpMUzMwSFRocXI2ZHE3c2JyT3dVbG1tbXVyenBxVWo1?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "BCN Retail",
-      "cat": "Architecture",
-      "date": "2026.12.18",
-      "title": "近視になるのを遅らせる？ BenQのスマート照明 最新機種は子どもにも目にも優しい工夫がいっぱい",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43M05XWmVjUHB3OV9YU0ZRdW03OG8xUnBPdDdScFpFUFRTWll4LVdYN1JqbXYtbERTT285VWNjcXVCVGVaVnNDZHZhWmlvZlhCbGc4TXVYWWNSNF9kVnRNTGpsRFBkQ281Z2c?oc=5",
-      "excerpt": "",
+      "thumbnailUrl": "images/news/2fcf592f0fff7fab.jpg",
+      "remoteThumbnailUrl": "https://www.yamagiwa.co.jp/wp-content/uploads/2026/12/TECTURE_-JOINED_banner2-1024x538.png",
       "today": true
     },
     {
