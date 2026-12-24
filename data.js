@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.24  02:10",
+  "fetchedAt": "2026.12.24  09:45",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -25,31 +25,31 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "大林組": {
+    "美術手帖": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "AXIS": {
+    "TECTURE MAG": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "日テレNEWS NNN": {
+    "美術展ナビ": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "美術手帖": {
+    "pronews.com": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "TECTURE MAG": {
+    "www.axismag.jp": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "美術展ナビ": {
+    "福井新聞社": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "pronews.com": {
+    "遠藤照明": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -73,13 +73,9 @@ window.LUMINO_DATA = {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "遠藤照明": {
+    "LPA": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
-    },
-    "LPA": {
-      "bg": "rgba(140,180,255,0.15)",
-      "fg": "#9cbcff"
     }
   },
   "articles": [
@@ -147,47 +143,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "大林組",
-      "cat": "Architecture",
-      "date": "2026.12.24",
-      "title": "2025年大阪・関西万博 パソナグループ×大林組 「未来の医療」エリアに天井照明型手術室『オペルミ®』を展示",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMNzJEV2VIZW1wamZadlBBeklPUklPUEh2NHhXM1pRUkdnZHRSRHJheGVVdEMwT3J3VndMRE1ibmlsVVRkaVFhU0lJcW5JVmNHdkJJVlNRUGFkd3V2MkFTeVF6VVM0OUtXNkE?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Art",
-      "date": "2026.12.24",
-      "title": "名作照明が集まる企画展『101灯のあかり展』を開催。",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbmNQb0dDNENjTXdaSWlkMmg4bzkwU2RoWng1Q08zcDhUNHBITVk5ZExnRExyYUV0Rk5YeWU5VG00ei14bi1fcmpJSXl0SXY1SU1iRnNvd0MzaXh3Y2pWTjBoMkRDZDNJcFZz?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "AXIS",
-      "cat": "Art",
-      "date": "2026.12.24",
-      "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "日テレNEWS NNN",
-      "cat": "Art",
-      "date": "2026.12.24",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "美術手帖",
       "cat": "Architecture",
       "date": "2026.12.24",
       "title": "東松照明と土門拳－語りつぐ写真－",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3WWwxODFodFVYOWdESWlWQ25BaldYS0lpejYzNDdVUnIza3BLQmwyY0xrNjNfX24yY3FhSEhxSjlIU0plU3N5cDE3c3BnczVCRlBLdg?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2026.12.24",
+      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -216,6 +185,44 @@ window.LUMINO_DATA = {
       "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
       "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2026.12.24",
+      "title": "【日本橋高島屋】北欧で誕生した名作照明100点が一堂に！そのデザイナーたちの功績や、100年前のパリ万博に出品された貴重なヴィンテージランプも公開！「北欧のあかり展 」3月5日（水）～24日（月）",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cXhBcFlPcElSUzAyNHZRV2FFTlRFSG4yS2FLS3VJa1dNNW1GS1l6Q25VU1FuTzBKQ3ZOcGZCa0JlQjloX3ZyeHl4Q2ZJaFdsbUc3NVFGUEYtbTdPbzdlQ1pCSzhYUkY4Q1hZ?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "www.axismag.jp",
+      "cat": "Architecture",
+      "date": "2026.12.24",
+      "title": "ワイ・エス・エムと7組のデザイナーによる 照明展「BEHIND THE LIGHT」開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZklCY1l3ZU1kNmEtektHVnFnbEJXNWVBZGlQSDFWOEJGR3JIaUdJcGxuSE1lZ1ZJdldrb19PRkVnS2VQNnZqZUU3UDlRd01JZDFLTWhnb3F3OThT?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "福井新聞社",
+      "cat": "Art",
+      "date": "2026.12.24",
+      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "遠藤照明",
+      "cat": "Technology",
+      "date": "2026.12.24",
+      "title": "プレスリリース：無線照明制御システム「Smart LEDZ」　累計納入実績5万件を突破",
+      "url": "https://www.endo-lighting.co.jp/news/20261224-01/",
+      "excerpt": "",
+      "thumbnailUrl": "images/news/703a30ac64a9e655.jpg",
+      "remoteThumbnailUrl": "https://www.endo-lighting.co.jp/endocms/wp-content/uploads/2024/05/SmartLEDZ_top202602.png",
       "today": true
     },
     {
@@ -451,17 +458,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/309de85286dea02b.jpg",
       "remoteThumbnailUrl": "https://www.sirius-ltg.com/news/wp-content/uploads/sites/2/2026/11/2855164_o.jpg",
-      "today": false
-    },
-    {
-      "source": "LPA",
-      "cat": "Architecture",
-      "date": "2026.11.17",
-      "title": "西日本シティビル開業",
-      "url": "https://www.lighting.co.jp/2026/11/17/nishinihoncitybuilding/",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/26d6095091e9e05a.jpg",
-      "remoteThumbnailUrl": "https://www.lighting.co.jp/wp-content/uploads/2026/11/32A7741-300x200.jpg",
       "today": false
     },
     {
