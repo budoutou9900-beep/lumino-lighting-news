@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.24  09:45",
+  "fetchedAt": "2026.12.24  16:59",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -25,11 +25,11 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "美術手帖": {
+    "TECTURE MAG": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "TECTURE MAG": {
+    "axismag.jp": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
@@ -143,29 +143,29 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "美術手帖",
-      "cat": "Architecture",
-      "date": "2026.12.24",
-      "title": "東松照明と土門拳－語りつぐ写真－",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3WWwxODFodFVYOWdESWlWQ25BaldYS0lpejYzNDdVUnIza3BLQmwyY0xrNjNfX24yY3FhSEhxSjlIU0plU3N5cDE3c3BnczVCRlBLdg?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Architecture",
-      "date": "2026.12.24",
-      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "TECTURE MAG",
       "cat": "Art",
       "date": "2026.12.24",
       "title": "奈良の照明ブランド・ニューライトポタリーが都内にて展示会「NEW LIGHT POTTERY / TOKYO EXHIBITION」開催",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GR2YtVUszVlpWRWVRQzJkZW9HQmU2RFJYLWtOU1ZESUdHWHVxdkNHQzYtU05oTm9xRkdsRTdOREFnazJRUHR0ckxVNHYyNE1SOWhnUWNHRQ?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "axismag.jp",
+      "cat": "Art",
+      "date": "2026.12.24",
+      "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Art",
+      "date": "2026.12.24",
+      "title": "特注照明のエキスパート・長谷川雅紀（株式会社レガレリーア）がこだわる、国内製造への取り組みと展示会開催に至る想い",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVXpUVDhvSWhHdlQxWG11cjE3elVSTEFTQ0NnQjhJajNoX1JvWExkd1VuSXBIZHF0aC1LMWlzMEFMZzBnVEFMS3V2ZjRIN01XcllsUjMxZw?oc=5",
       "excerpt": "",
       "today": true
     },
