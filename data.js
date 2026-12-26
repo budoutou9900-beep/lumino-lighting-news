@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.25  21:52",
+  "fetchedAt": "2026.12.26  01:59",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -78,7 +78,7 @@ window.LUMINO_DATA = {
     {
       "source": "マイナビニュース",
       "cat": "Architecture",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "東京都・武蔵野美術大でエットレ・ソットサスがデザインした照明を展示",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43R3dnekxJVnV1RlY1TFl3NnVScVp1U09Md0lUQWF3OGhHQVZaaXYzaUVRc3g3cXpZSElMS1VqSWxpRGtNNDdlaDVxWmNGcF9ubnltM19oVU1XcURmOTYtY0pWaWo?oc=5",
       "excerpt": "",
@@ -87,7 +87,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "国際的な照明デザインアワード「LIT LIGHTING DESIGN AWARDS 2024」にて\"The Creation\"が最優秀賞を受賞",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZl9oNk8wUlVjcUxsOUMyTmxWWnVCS0RLeTlLaEw3MEptam5xT2hTWFFNS0Z4UHpZSXR3NEFIZHN4UTVzU0UwbHB3QUs0aDJtVmdqQlljRzJ0MmpJcGR0WDJxeEhfWDhMa0E?oc=5",
       "excerpt": "",
@@ -96,7 +96,7 @@ window.LUMINO_DATA = {
     {
       "source": "銀座経済新聞",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "ライティング・アーキテクト・豊久将三さんが光のインスタレーション",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VUEdnaDRha250ZGI0LTdpM1ZkUDQwRmxWUGRQU2xRdWI5cV9sSUhqX0Uyc3Y4UjBwblZkZkpLUnRnY0Znd1FxdzVobUFZS0k?oc=5",
       "excerpt": "",
@@ -105,7 +105,7 @@ window.LUMINO_DATA = {
     {
       "source": "ぴあエンタメ情報",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "『イサム・ノグチ 発見の道』東京都美術館にて開催中 石彫作品や「あかり」などでその創作の足跡をたどる展覧会",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZX0VaYUxtczlqM1B6T2lBdGMwUzdMVkdUSGRpY2t3RTgzT2ZTRC1DMElnUDdPT2ZCZVV6eGpsSjVzM0xrV2R0MW5fc21LaUctZlpaZGRIT0pla2FNckJBenpLaGxfYklBMTd3N0hEYw?oc=5",
       "excerpt": "",
@@ -114,7 +114,7 @@ window.LUMINO_DATA = {
     {
       "source": "中日新聞Web",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "光と影 ＳＦ的世界へ 「特殊照明作家」市川平さん セルフコラボ展",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RbVM0Nnp6NFZjcXBtUlQ1OXJLenZZdGp4S2QtZ2tNcnY4Wm9XY2dxaGlJSnBQMUxuTktYbEFvU0hXRjI3TmxHWmN1Y1FEU1dSU2dR?oc=5",
       "excerpt": "",
@@ -123,7 +123,7 @@ window.LUMINO_DATA = {
     {
       "source": "ADF Web Magazine",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "照明アーティスト 松尾高弘が「The Creation」でLIT Lighting Design Awards 2024で受賞",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEdnaEh5NEU5T1VULUZHMXplZmJRLUV0cFVXUmh2MnJycXpQdHo2WUFlWGdzTWlUMUJlcVRTUmtWcERQX2xlWEloMGoxZXZsazJNWXh0eS1XUEV2TzVEVlQxMEJlNmRFeGRkcUFsWU53WE4zSnozVnIxRFE4dEtBdktMaWU3R3ZyU2JUYnVDV2FXSHdyVVJqMXdWTmRQaEJGVkxHTnZQNkdjQURIOG5lMFFGemxsTjZQWGRGNV9PUmo?oc=5",
       "excerpt": "",
@@ -132,7 +132,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "特注照明のエキスパート・長谷川雅紀（株式会社レガレリーア）がこだわる、国内製造への取り組みと展示会開催に至る想い",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVXpUVDhvSWhHdlQxWG11cjE3elVSTEFTQ0NnQjhJajNoX1JvWExkd1VuSXBIZHF0aC1LMWlzMEFMZzBnVEFMS3V2ZjRIN01XcllsUjMxZw?oc=5",
       "excerpt": "",
@@ -141,7 +141,7 @@ window.LUMINO_DATA = {
     {
       "source": "美術展ナビ",
       "cat": "Architecture",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
       "excerpt": "",
@@ -150,7 +150,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "照明計画を手掛けた2プロジェクトが「LIT ライティングデザインアワード2024」受賞 | 株式会社YAMAGIWAのプレスリリース",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZU1lN2lPMEFHYXBfUk9IUk1ZYk82OXhETWMxWGM1bWhzcE9MYjdocncxc2ptV2VWa0lMWm13SzhoVlhXZzZ1WmVzWDN4blQ2NnZpOHk0dzJ0ajVYZmFkcjBVQldDQXhBallj?oc=5",
       "excerpt": "",
@@ -159,7 +159,7 @@ window.LUMINO_DATA = {
     {
       "source": "pronews.com",
       "cat": "Technology",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
       "excerpt": "",
@@ -168,7 +168,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "【日本橋高島屋】北欧で誕生した名作照明100点が一堂に！そのデザイナーたちの功績や、100年前のパリ万博に出品された貴重なヴィンテージランプも公開！「北欧のあかり展 」3月5日（水）～24日（月）",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cXhBcFlPcElSUzAyNHZRV2FFTlRFSG4yS2FLS3VJa1dNNW1GS1l6Q25VU1FuTzBKQ3ZOcGZCa0JlQjloX3ZyeHl4Q2ZJaFdsbUc3NVFGUEYtbTdPbzdlQ1pCSzhYUkY4Q1hZ?oc=5",
       "excerpt": "",
@@ -177,7 +177,7 @@ window.LUMINO_DATA = {
     {
       "source": "TECTURE MAG",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "レガレリーア / 長谷川雅紀特注照明展「縞」 - 1台からオーダー照明の制作に対応している特注照明メーカーの展示会、TIERS GALLERYにて12/11まで",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWC1ZYnBwZER4SGJBN0VmdzRpN2FwM1NsMEprN0lxN0tkWkN5b21uNENkOTh4SDVYOTdQclhUYnRwaVdGbFZTRWQ5OUVQZTJEb2UwTW9heWI?oc=5",
       "excerpt": "",
@@ -186,7 +186,7 @@ window.LUMINO_DATA = {
     {
       "source": "福井新聞社",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
       "excerpt": "",
@@ -195,18 +195,18 @@ window.LUMINO_DATA = {
     {
       "source": "日テレNEWS NNN",
       "cat": "Art",
-      "date": "2026.12.25",
+      "date": "2026.12.26",
       "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "TECTURE MAG",
+      "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.25",
-      "title": "ワイ・エス・エム創業30周年記念展「BEHIND THE LIGHT」TIERS GALLERY by arakawagripにて、14の特注照明を展示",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SNHA0cHJjb3RvR1RGc09WRjdfTjN3SkFXY1VsUElZNFIwNlFXT2I3Zi1fNmpZRDhsQ0JWaEhrUkxNeko5aHRCV2ozeG03QWdRYTN4M3JRNA?oc=5",
+      "date": "2026.12.26",
+      "title": "イタリア照明ブランド「FLOS」の人気アイテムを多数展示！「Flos Design Space」を10月12日（土）IDC OTSUKA 新宿ショールームに新設",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11MXA4OUhGYzktZ3Vkc3ROc0RHeHpVckVVV2ViVEMwR3Q0bmxkNWJYcS1XZWc2RjREa1k0eVpIbzNPMEpmbzdqQ1JGWWpTN1l1TW5LUk9Fd3QtYmhIZTh6RW0wTGQ1NzgxSkVV?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -496,17 +496,6 @@ window.LUMINO_DATA = {
       "title": "【受賞情報】照明学会_照明デザイン分科会主催シンポジウムにて受賞プロジェクトのプレゼンテーションを行いました。",
       "url": "https://www.sirius-ltg.com/news/%e6%9c%aa%e5%88%86%e9%a1%9e/1469/",
       "excerpt": "",
-      "today": false
-    },
-    {
-      "source": "岩崎電気",
-      "cat": "Technology",
-      "date": "2026.11.11",
-      "title": "イベント情報 - ハイウェイテクノフェア2026",
-      "url": "https://www.iwasaki.co.jp/NEWS/event/2026/htf.html",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/22b510dbae1e95ee.jpg",
-      "remoteThumbnailUrl": "https://www.iwasaki.co.jp/shared/images/og_thumb.png",
       "today": false
     }
   ]
