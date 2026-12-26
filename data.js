@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.26  01:59",
+  "fetchedAt": "2026.12.26  08:21",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -487,15 +487,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/960eda6b341344e4.jpg",
       "remoteThumbnailUrl": "https://www.yamagiwa.co.jp/wp-content/uploads/2020/12/ogp.png",
-      "today": false
-    },
-    {
-      "source": "シリウスライティングオフィス",
-      "cat": "Architecture",
-      "date": "2026.11.11",
-      "title": "【受賞情報】照明学会_照明デザイン分科会主催シンポジウムにて受賞プロジェクトのプレゼンテーションを行いました。",
-      "url": "https://www.sirius-ltg.com/news/%e6%9c%aa%e5%88%86%e9%a1%9e/1469/",
-      "excerpt": "",
       "today": false
     }
   ]
