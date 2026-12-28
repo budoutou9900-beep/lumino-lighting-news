@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.28  09:12",
+  "fetchedAt": "2026.12.28  20:32",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -37,11 +37,11 @@ window.LUMINO_DATA = {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "www.axismag.jp": {
+    "福井新聞社": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "福井新聞社": {
+    "www.axismag.jp": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
@@ -143,6 +143,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "PR TIMES",
+      "cat": "Art",
+      "date": "2026.12.28",
+      "title": "特注照明のエキスパート・長谷川雅紀（株式会社レガレリーア）がこだわる、国内製造への取り組みと展示会開催に至る想い",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVXpUVDhvSWhHdlQxWG11cjE3elVSTEFTQ0NnQjhJajNoX1JvWExkd1VuSXBIZHF0aC1LMWlzMEFMZzBnVEFMS3V2ZjRIN01XcllsUjMxZw?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2026.12.28",
@@ -179,15 +188,6 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "www.axismag.jp",
-      "cat": "Architecture",
-      "date": "2026.12.28",
-      "title": "ワイ・エス・エムと7組のデザイナーによる 照明展「BEHIND THE LIGHT」開催",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZklCY1l3ZU1kNmEtektHVnFnbEJXNWVBZGlQSDFWOEJGR3JIaUdJcGxuSE1lZ1ZJdldrb19PRkVnS2VQNnZqZUU3UDlRd01JZDFLTWhnb3F3OThT?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "福井新聞社",
       "cat": "Art",
       "date": "2026.12.28",
@@ -197,20 +197,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "日テレNEWS NNN",
-      "cat": "Art",
+      "source": "www.axismag.jp",
+      "cat": "Architecture",
       "date": "2026.12.28",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
+      "title": "ワイ・エス・エムと7組のデザイナーによる 照明展「BEHIND THE LIGHT」開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZklCY1l3ZU1kNmEtektHVnFnbEJXNWVBZGlQSDFWOEJGR3JIaUdJcGxuSE1lZ1ZJdldrb19PRkVnS2VQNnZqZUU3UDlRd01JZDFLTWhnb3F3OThT?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "TECTURE MAG",
+      "source": "日テレNEWS NNN",
       "cat": "Art",
       "date": "2026.12.28",
-      "title": "レガレリーア / 長谷川雅紀特注照明展「縞」 - 1台からオーダー照明の制作に対応している特注照明メーカーの展示会、TIERS GALLERYにて12/11まで",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWC1ZYnBwZER4SGJBN0VmdzRpN2FwM1NsMEprN0lxN0tkWkN5b21uNENkOTh4SDVYOTdQclhUYnRwaVdGbFZTRWQ5OUVQZTJEb2UwTW9heWI?oc=5",
+      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
       "excerpt": "",
       "today": true
     },
