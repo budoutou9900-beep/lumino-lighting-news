@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.28  01:54",
+  "fetchedAt": "2026.12.28  09:12",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -37,11 +37,11 @@ window.LUMINO_DATA = {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "福井新聞社": {
+    "www.axismag.jp": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "www.axismag.jp": {
+    "福井新聞社": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
@@ -116,15 +116,6 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "PR TIMES",
-      "cat": "Art",
-      "date": "2026.12.28",
-      "title": "SHISEIDO THE STORE WINDOW GALLERY SAKURA SEASON 東松照明氏による桜のインスタレーション さくら 桜 サクラ",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DX1NRejhfVFZIM2RvaFRtQm1ocUJCRUpiU1dNTThJVzB0NFYyNEtaOUdKUTBwX3didUEtRE13dk1LZmg5empjNTk5Y3NwTE9RckF1ZTZpN1JJWjFDV3hwNGc4SmNZckFfV0M0?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "中日新聞Web",
       "cat": "Art",
       "date": "2026.12.28",
@@ -139,6 +130,15 @@ window.LUMINO_DATA = {
       "date": "2026.12.28",
       "title": "照明アーティスト 松尾高弘が「The Creation」でLIT Lighting Design Awards 2024で受賞",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEdnaEh5NEU5T1VULUZHMXplZmJRLUV0cFVXUmh2MnJycXpQdHo2WUFlWGdzTWlUMUJlcVRTUmtWcERQX2xlWEloMGoxZXZsazJNWXh0eS1XUEV2TzVEVlQxMEJlNmRFeGRkcUFsWU53WE4zSnozVnIxRFE4dEtBdktMaWU3R3ZyU2JUYnVDV2FXSHdyVVJqMXdWTmRQaEJGVkxHTnZQNkdjQURIOG5lMFFGemxsTjZQWGRGNV9PUmo?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2026.12.28",
+      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -179,15 +179,6 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "福井新聞社",
-      "cat": "Art",
-      "date": "2026.12.28",
-      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "www.axismag.jp",
       "cat": "Architecture",
       "date": "2026.12.28",
@@ -197,10 +188,19 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "福井新聞社",
+      "cat": "Art",
+      "date": "2026.12.28",
+      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "日テレNEWS NNN",
       "cat": "Art",
       "date": "2026.12.28",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）",
+      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
       "excerpt": "",
       "today": true
@@ -480,17 +480,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/f7bf0c90ce6634c9.jpg",
       "remoteThumbnailUrl": "https://yamagiwa.instawp.xyz/wp-content/uploads/2026/11/261020_SIDE_Web_WO-Crop-2-2048x2048-1-1024x1024.jpg",
-      "today": false
-    },
-    {
-      "source": "YAMAGIWA",
-      "cat": "Technology",
-      "date": "2026.11.13",
-      "title": "システム障害によるメール送受信、お問い合わせフォームの不具合について",
-      "url": "https://www.yamagiwa.co.jp/news/80523/",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/960eda6b341344e4.jpg",
-      "remoteThumbnailUrl": "https://www.yamagiwa.co.jp/wp-content/uploads/2020/12/ogp.png",
       "today": false
     }
   ]
