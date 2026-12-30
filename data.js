@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.30  16:46",
+  "fetchedAt": "2026.12.30  22:38",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -21,7 +21,7 @@ window.LUMINO_DATA = {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "axismag.jp": {
+    "TECTURE MAG": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
@@ -29,19 +29,19 @@ window.LUMINO_DATA = {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "TECTURE MAG": {
+    "美術展ナビ": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "美術展ナビ": {
+    "www.axismag.jp": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "www.axismag.jp": {
+    "福井新聞社": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "福井新聞社": {
+    "日テレNEWS NNN": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
@@ -121,29 +121,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "axismag.jp",
-      "cat": "Art",
-      "date": "2026.12.30",
-      "title": "倉俣史朗デザインの照明「Hydrogen Dream」 世田谷美術館の展覧展に合わせて復刻",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUGdBdWdvdGd0bmJGX1JKWEF1VnhtVm9JeFJ3cXBFNHpSVmxrTHpfaWtXbDBySFRUbjhHUWR0NTdDaE9hYnpiMVJQLXlmdkFtTXlOM2tMOTdiMVVR?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "PR TIMES",
-      "cat": "Art",
+      "cat": "Architecture",
       "date": "2026.12.30",
-      "title": "特注照明のエキスパート・長谷川雅紀（株式会社レガレリーア）がこだわる、国内製造への取り組みと展示会開催に至る想い",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVXpUVDhvSWhHdlQxWG11cjE3elVSTEFTQ0NnQjhJajNoX1JvWExkd1VuSXBIZHF0aC1LMWlzMEFMZzBnVEFMS3V2ZjRIN01XcllsUjMxZw?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "pronews.com",
-      "cat": "Technology",
-      "date": "2026.12.30",
-      "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
+      "title": "【日本橋高島屋】北欧で誕生した名作照明100点が一堂に！そのデザイナーたちの功績や、100年前のパリ万博に出品された貴重なヴィンテージランプも公開！「北欧のあかり展 」3月5日（水）～24日（月）",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cXhBcFlPcElSUzAyNHZRV2FFTlRFSG4yS2FLS3VJa1dNNW1GS1l6Q25VU1FuTzBKQ3ZOcGZCa0JlQjloX3ZyeHl4Q2ZJaFdsbUc3NVFGUEYtbTdPbzdlQ1pCSzhYUkY4Q1hZ?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -157,20 +139,11 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "PR TIMES",
-      "cat": "Architecture",
+      "source": "pronews.com",
+      "cat": "Technology",
       "date": "2026.12.30",
-      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Architecture",
-      "date": "2026.12.30",
-      "title": "照明計画を手掛けた2プロジェクトが「LIT ライティングデザインアワード2024」受賞 | 株式会社YAMAGIWAのプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZU1lN2lPMEFHYXBfUk9IUk1ZYk82OXhETWMxWGM1bWhzcE9MYjdocncxc2ptV2VWa0lMWm13SzhoVlhXZzZ1WmVzWDN4blQ2NnZpOHk0dzJ0ajVYZmFkcjBVQldDQXhBallj?oc=5",
+      "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -207,6 +180,33 @@ window.LUMINO_DATA = {
       "date": "2026.12.30",
       "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Technology",
+      "date": "2026.12.30",
+      "title": "【トーヨーキッチンスタイル先行発売】FLOSの最新作商品が登場！タイムレスでノスタルジックな照明「スーパーワイヤーT」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbFd2UlU3Sk5wUzJGMTVjb2QyR3U3T2M3UEJMb1p0YXhWeWFXeW5CMnJJQlJUb0pTMEI3a3RCWE5jeFNBM2w4N1p5OEFlT28xclg1TWFTY29KbkI4VUlIdmRTYkFfSFEyVXc?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2026.12.30",
+      "title": "照明計画を手掛けた2プロジェクトが「LIT ライティングデザインアワード2024」受賞 | 株式会社YAMAGIWAのプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZU1lN2lPMEFHYXBfUk9IUk1ZYk82OXhETWMxWGM1bWhzcE9MYjdocncxc2ptV2VWa0lMWm13SzhoVlhXZzZ1WmVzWDN4blQ2NnZpOHk0dzJ0ajVYZmFkcjBVQldDQXhBallj?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "日テレNEWS NNN",
+      "cat": "Art",
+      "date": "2026.12.30",
+      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
       "excerpt": "",
       "today": true
     },
