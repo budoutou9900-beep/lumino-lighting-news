@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.31  03:20",
+  "fetchedAt": "2026.12.31  11:51",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -41,37 +41,33 @@ window.LUMINO_DATA = {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "日テレNEWS NNN": {
+    "遠藤照明": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "遠藤照明": {
+    "大光電機": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "大光電機": {
+    "DNライティング": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "DNライティング": {
+    "YAMAGIWA": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "YAMAGIWA": {
+    "岩崎電気": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "岩崎電気": {
+    "シリウスライティングオフィス": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "シリウスライティングオフィス": {
+    "LPA": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
-    },
-    "LPA": {
-      "bg": "rgba(110,231,168,0.14)",
-      "fg": "#74e6a6"
     }
   },
   "articles": [
@@ -130,6 +126,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "PR TIMES",
+      "cat": "Art",
+      "date": "2026.12.31",
+      "title": "特注照明のエキスパート・長谷川雅紀（株式会社レガレリーア）がこだわる、国内製造への取り組みと展示会開催に至る想い",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVXpUVDhvSWhHdlQxWG11cjE3elVSTEFTQ0NnQjhJajNoX1JvWExkd1VuSXBIZHF0aC1LMWlzMEFMZzBnVEFMS3V2ZjRIN01XcllsUjMxZw?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "pronews.com",
       "cat": "Technology",
       "date": "2026.12.31",
@@ -157,20 +162,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "福井新聞社",
-      "cat": "Art",
-      "date": "2026.12.31",
-      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "PR TIMES",
       "cat": "Technology",
       "date": "2026.12.31",
       "title": "【トーヨーキッチンスタイル先行発売】FLOSの最新作商品が登場！タイムレスでノスタルジックな照明「スーパーワイヤーT」",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbFd2UlU3Sk5wUzJGMTVjb2QyR3U3T2M3UEJMb1p0YXhWeWFXeW5CMnJJQlJUb0pTMEI3a3RCWE5jeFNBM2w4N1p5OEFlT28xclg1TWFTY29KbkI4VUlIdmRTYkFfSFEyVXc?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "福井新聞社",
+      "cat": "Art",
+      "date": "2026.12.31",
+      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -198,15 +203,6 @@ window.LUMINO_DATA = {
       "date": "2026.12.31",
       "title": "照明計画を手掛けた2プロジェクトが「LIT ライティングデザインアワード2024」受賞 | 株式会社YAMAGIWAのプレスリリース",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZU1lN2lPMEFHYXBfUk9IUk1ZYk82OXhETWMxWGM1bWhzcE9MYjdocncxc2ptV2VWa0lMWm13SzhoVlhXZzZ1WmVzWDN4blQ2NnZpOHk0dzJ0ajVYZmFkcjBVQldDQXhBallj?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "日テレNEWS NNN",
-      "cat": "Art",
-      "date": "2026.12.31",
-      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -465,17 +461,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/81f27418ab7d1eaf.jpg",
       "remoteThumbnailUrl": "https://www.endo-lighting.co.jp/endocms/wp-content/uploads/2026/11/welness-office2560.oshirase.png",
-      "today": false
-    },
-    {
-      "source": "YAMAGIWA",
-      "cat": "Technology",
-      "date": "2026.11.16",
-      "title": "スペインインテリア展示会「encounter – between things」にVIBIA日本総代理店として参加",
-      "url": "https://www.yamagiwa.co.jp/news/80552/",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/f7bf0c90ce6634c9.jpg",
-      "remoteThumbnailUrl": "https://yamagiwa.instawp.xyz/wp-content/uploads/2026/11/261020_SIDE_Web_WO-Crop-2-2048x2048-1-1024x1024.jpg",
       "today": false
     }
   ]
