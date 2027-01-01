@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2027.01.01  01:07",
+  "fetchedAt": "2027.01.01  09:10",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -134,6 +134,15 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2027.01.01",
+      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
       "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2027.01.01",
@@ -193,15 +202,6 @@ window.LUMINO_DATA = {
       "date": "2027.01.01",
       "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Architecture",
-      "date": "2027.01.01",
-      "title": "YAMAGIWA九州支店が一般社団法人照明学会「優秀照明施設九州支部長賞」を受賞",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsYVFVdzY4VUFoaGlVWFFrY1dOc1hYeEk1MlBGc1EtbW5pWURVUjI4bWVDRjRBZ2dzTWRSbFZZOGZwR1ktVm9ud05pVnNqZHRvSEpUOFZHQlVYT2NaMU5MTkxpZGNBVzFHSGY0?oc=5",
       "excerpt": "",
       "today": true
     },
