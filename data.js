@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2026.12.31  19:24",
+  "fetchedAt": "2027.01.01  01:07",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -25,27 +25,27 @@ window.LUMINO_DATA = {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "pronews.com": {
+    "美術展ナビ": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "TECTURE MAG": {
+    "福井新聞社": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "美術展ナビ": {
+    "TECTURE MAG": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "福井新聞社": {
+    "www.axismag.jp": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "www.axismag.jp": {
+    "日テレNEWS NNN": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "日テレNEWS NNN": {
+    "AXIS": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
@@ -82,7 +82,7 @@ window.LUMINO_DATA = {
     {
       "source": "マイナビニュース",
       "cat": "Architecture",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "東京都・武蔵野美術大でエットレ・ソットサスがデザインした照明を展示",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43R3dnekxJVnV1RlY1TFl3NnVScVp1U09Md0lUQWF3OGhHQVZaaXYzaUVRc3g3cXpZSElMS1VqSWxpRGtNNDdlaDVxWmNGcF9ubnltM19oVU1XcURmOTYtY0pWaWo?oc=5",
       "excerpt": "",
@@ -91,7 +91,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "国際的な照明デザインアワード「LIT LIGHTING DESIGN AWARDS 2024」にて\"The Creation\"が最優秀賞を受賞",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZl9oNk8wUlVjcUxsOUMyTmxWWnVCS0RLeTlLaEw3MEptam5xT2hTWFFNS0Z4UHpZSXR3NEFIZHN4UTVzU0UwbHB3QUs0aDJtVmdqQlljRzJ0MmpJcGR0WDJxeEhfWDhMa0E?oc=5",
       "excerpt": "",
@@ -100,7 +100,7 @@ window.LUMINO_DATA = {
     {
       "source": "攻城団",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "姫路城の写真：姫路城×彩時記（ライティングインスタレーション）［こうの］",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oS0JzMEdSSlZjRjJHN2I1QVJkc1h6Q2liTDdoVTd1b1Y3c1RqS3NkT0FOdlRVc29UUHVHTi10Q2tMVzM2SE5DUUJNME9WZXBTcGpUeFM3NA?oc=5",
       "excerpt": "",
@@ -109,7 +109,7 @@ window.LUMINO_DATA = {
     {
       "source": "銀座経済新聞",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "ライティング・アーキテクト・豊久将三さんが光のインスタレーション",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VUEdnaDRha250ZGI0LTdpM1ZkUDQwRmxWUGRQU2xRdWI5cV9sSUhqX0Uyc3Y4UjBwblZkZkpLUnRnY0Znd1FxdzVobUFZS0k?oc=5",
       "excerpt": "",
@@ -118,7 +118,7 @@ window.LUMINO_DATA = {
     {
       "source": "中日新聞Web",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "光と影 ＳＦ的世界へ 「特殊照明作家」市川平さん セルフコラボ展",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RbVM0Nnp6NFZjcXBtUlQ1OXJLenZZdGp4S2QtZ2tNcnY4Wm9XY2dxaGlJSnBQMUxuTktYbEFvU0hXRjI3TmxHWmN1Y1FEU1dSU2dR?oc=5",
       "excerpt": "",
@@ -127,34 +127,16 @@ window.LUMINO_DATA = {
     {
       "source": "ADF Web Magazine",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "照明アーティスト 松尾高弘が「The Creation」でLIT Lighting Design Awards 2024で受賞",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEdnaEh5NEU5T1VULUZHMXplZmJRLUV0cFVXUmh2MnJycXpQdHo2WUFlWGdzTWlUMUJlcVRTUmtWcERQX2xlWEloMGoxZXZsazJNWXh0eS1XUEV2TzVEVlQxMEJlNmRFeGRkcUFsWU53WE4zSnozVnIxRFE4dEtBdktMaWU3R3ZyU2JUYnVDV2FXSHdyVVJqMXdWTmRQaEJGVkxHTnZQNkdjQURIOG5lMFFGemxsTjZQWGRGNV9PUmo?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "pronews.com",
-      "cat": "Technology",
-      "date": "2026.12.31",
-      "title": "Harlowe、LEDライト「Sol 5」展示。クラシックデザインと最新技術が融合した照明製品",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMkRENDJJNWhfaGcxc3VHdnhiQUxkeVNvVHR5YUdtT1hXOWJ4ZkFmWG00Y25iZjUzZHRWZEdnV0s5SG1wdExPYjBHV3Btem1XYnQzM3B6dWJJNEdrS0hiMExUTTM?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "TECTURE MAG",
-      "cat": "Art",
-      "date": "2026.12.31",
-      "title": "奈良の照明ブランド・ニューライトポタリーが都内にて展示会「NEW LIGHT POTTERY / TOKYO EXHIBITION」開催",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GR2YtVUszVlpWRWVRQzJkZW9HQmU2RFJYLWtOU1ZESUdHWHVxdkNHQzYtU05oTm9xRkdsRTdOREFnazJRUHR0ckxVNHYyNE1SOWhnUWNHRQ?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
       "source": "美術展ナビ",
       "cat": "Architecture",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
       "excerpt": "",
@@ -163,7 +145,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Technology",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "【トーヨーキッチンスタイル先行発売】FLOSの最新作商品が登場！タイムレスでノスタルジックな照明「スーパーワイヤーT」",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbFd2UlU3Sk5wUzJGMTVjb2QyR3U3T2M3UEJMb1p0YXhWeWFXeW5CMnJJQlJUb0pTMEI3a3RCWE5jeFNBM2w4N1p5OEFlT28xclg1TWFTY29KbkI4VUlIdmRTYkFfSFEyVXc?oc=5",
       "excerpt": "",
@@ -172,7 +154,7 @@ window.LUMINO_DATA = {
     {
       "source": "福井新聞社",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
       "excerpt": "",
@@ -181,7 +163,7 @@ window.LUMINO_DATA = {
     {
       "source": "TECTURE MAG",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "レガレリーア / 長谷川雅紀特注照明展「縞」 - 1台からオーダー照明の制作に対応している特注照明メーカーの展示会、TIERS GALLERYにて12/11まで",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWC1ZYnBwZER4SGJBN0VmdzRpN2FwM1NsMEprN0lxN0tkWkN5b21uNENkOTh4SDVYOTdQclhUYnRwaVdGbFZTRWQ5OUVQZTJEb2UwTW9heWI?oc=5",
       "excerpt": "",
@@ -190,7 +172,7 @@ window.LUMINO_DATA = {
     {
       "source": "www.axismag.jp",
       "cat": "Architecture",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "ワイ・エス・エムと7組のデザイナーによる 照明展「BEHIND THE LIGHT」開催",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZklCY1l3ZU1kNmEtektHVnFnbEJXNWVBZGlQSDFWOEJGR3JIaUdJcGxuSE1lZ1ZJdldrb19PRkVnS2VQNnZqZUU3UDlRd01JZDFLTWhnb3F3OThT?oc=5",
       "excerpt": "",
@@ -199,7 +181,7 @@ window.LUMINO_DATA = {
     {
       "source": "PR TIMES",
       "cat": "Architecture",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "照明計画を手掛けた2プロジェクトが「LIT ライティングデザインアワード2024」受賞 | 株式会社YAMAGIWAのプレスリリース",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZU1lN2lPMEFHYXBfUk9IUk1ZYk82OXhETWMxWGM1bWhzcE9MYjdocncxc2ptV2VWa0lMWm13SzhoVlhXZzZ1WmVzWDN4blQ2NnZpOHk0dzJ0ajVYZmFkcjBVQldDQXhBallj?oc=5",
       "excerpt": "",
@@ -208,9 +190,27 @@ window.LUMINO_DATA = {
     {
       "source": "日テレNEWS NNN",
       "cat": "Art",
-      "date": "2026.12.31",
+      "date": "2027.01.01",
       "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2027.01.01",
+      "title": "YAMAGIWA九州支店が一般社団法人照明学会「優秀照明施設九州支部長賞」を受賞",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsYVFVdzY4VUFoaGlVWFFrY1dOc1hYeEk1MlBGc1EtbW5pWURVUjI4bWVDRjRBZ2dzTWRSbFZZOGZwR1ktVm9ud05pVnNqZHRvSEpUOFZHQlVYT2NaMU5MTkxpZGNBVzFHSGY0?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "AXIS",
+      "cat": "Architecture",
+      "date": "2027.01.01",
+      "title": "機にかかる絹糸の美しさを照明に 坂下 麦「HAKU」がDESIGN LIVEで展示",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCVGFLaDdnTWxvRVNleG9USnhMa1dwUExwM2R1SzBMQ2liRkY1LWdidWlHMXNuaEZEck5hSWFQaVg0bGY3RkhmSmVNRzItT2dJZWJjRXliYUVzd245?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -458,17 +458,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/309de85286dea02b.jpg",
       "remoteThumbnailUrl": "https://www.sirius-ltg.com/news/wp-content/uploads/sites/2/2026/11/2855164_o.jpg",
-      "today": false
-    },
-    {
-      "source": "遠藤照明",
-      "cat": "Technology",
-      "date": "2026.11.17",
-      "title": "セミナー「ウェルネスオフィス」を考える ― 健康・知的生産性・企業価値を高める空間づくり ―",
-      "url": "https://www.endo-lighting.co.jp/news/20261117-01/",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/81f27418ab7d1eaf.jpg",
-      "remoteThumbnailUrl": "https://www.endo-lighting.co.jp/endocms/wp-content/uploads/2026/11/welness-office2560.oshirase.png",
       "today": false
     }
   ]
