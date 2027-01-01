@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2027.01.01  17:53",
+  "fetchedAt": "2027.01.01  23:09",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -131,10 +131,10 @@ window.LUMINO_DATA = {
     },
     {
       "source": "PR TIMES",
-      "cat": "Technology",
+      "cat": "Architecture",
       "date": "2027.01.01",
-      "title": "【トーヨーキッチンスタイル先行発売】FLOSの最新作商品が登場！タイムレスでノスタルジックな照明「スーパーワイヤーT」",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbFd2UlU3Sk5wUzJGMTVjb2QyR3U3T2M3UEJMb1p0YXhWeWFXeW5CMnJJQlJUb0pTMEI3a3RCWE5jeFNBM2w4N1p5OEFlT28xclg1TWFTY29KbkI4VUlIdmRTYkFfSFEyVXc?oc=5",
+      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -144,15 +144,6 @@ window.LUMINO_DATA = {
       "date": "2027.01.01",
       "title": "レガレリーア / 長谷川雅紀特注照明展「縞」 - 1台からオーダー照明の制作に対応している特注照明メーカーの展示会、TIERS GALLERYにて12/11まで",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWC1ZYnBwZER4SGJBN0VmdzRpN2FwM1NsMEprN0lxN0tkWkN5b21uNENkOTh4SDVYOTdQclhUYnRwaVdGbFZTRWQ5OUVQZTJEb2UwTW9heWI?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Architecture",
-      "date": "2027.01.01",
-      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -207,6 +198,15 @@ window.LUMINO_DATA = {
       "date": "2027.01.01",
       "title": "イタリア照明ブランド「FLOS」の人気アイテムを多数展示！「Flos Design Space」を10月12日（土）IDC OTSUKA 新宿ショールームに新設",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11MXA4OUhGYzktZ3Vkc3ROc0RHeHpVckVVV2ViVEMwR3Q0bmxkNWJYcS1XZWc2RjREa1k0eVpIbzNPMEpmbzdqQ1JGWWpTN1l1TW5LUk9Fd3QtYmhIZTh6RW0wTGQ1NzgxSkVV?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "TECTURE MAG",
+      "cat": "Architecture",
+      "date": "2027.01.01",
+      "title": "ワイ・エス・エム創業30周年記念展「BEHIND THE LIGHT」TIERS GALLERY by arakawagripにて、14の特注照明を展示",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SNHA0cHJjb3RvR1RGc09WRjdfTjN3SkFXY1VsUElZNFIwNlFXT2I3Zi1fNmpZRDhsQ0JWaEhrUkxNeko5aHRCV2ozeG03QWdRYTN4M3JRNA?oc=5",
       "excerpt": "",
       "today": true
     },
