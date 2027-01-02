@@ -1,5 +1,5 @@
 window.LUMINO_DATA = {
-  "fetchedAt": "2027.01.02  04:31",
+  "fetchedAt": "2027.01.02  11:54",
   "sourceColors": {
     "マイナビニュース": {
       "bg": "rgba(247,195,86,0.14)",
@@ -9,43 +9,43 @@ window.LUMINO_DATA = {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "名城大学": {
+    "攻城団": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "Newscast.jp": {
+    "銀座経済新聞": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "九州大学": {
+    "中日新聞Web": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
-    "アイリスオーヤマ株式会社": {
+    "ADF Web Magazine": {
       "bg": "rgba(140,180,255,0.15)",
       "fg": "#9cbcff"
     },
-    "ELLE": {
+    "美術展ナビ": {
       "bg": "rgba(255,170,120,0.15)",
       "fg": "#ffaa78"
     },
-    "ADF Web Magazine": {
+    "TECTURE MAG": {
       "bg": "rgba(247,195,86,0.14)",
       "fg": "#f5c560"
     },
-    "どらったら！！": {
+    "www.axismag.jp": {
       "bg": "rgba(79,209,197,0.14)",
       "fg": "#5bd6c9"
     },
-    "東京新聞": {
+    "日テレNEWS NNN": {
       "bg": "rgba(167,139,250,0.16)",
       "fg": "#b79cf7"
     },
-    "物流ニュースのLNEWS": {
+    "福井新聞社": {
       "bg": "rgba(110,231,168,0.14)",
       "fg": "#74e6a6"
     },
-    "上毛新聞電子版": {
+    "AXIS": {
       "bg": "rgba(246,165,176,0.15)",
       "fg": "#f3a3ae"
     },
@@ -98,65 +98,29 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "名城大学",
-      "cat": "Architecture",
+      "source": "攻城団",
+      "cat": "Art",
       "date": "2027.01.02",
-      "title": "トップページ／ニュース 天白キャンパス正門アプローチ、ナゴヤドーム前キャンパスの照明が照明普及賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sT2dueVpPdW1MQ3dPd1MwWGJtNFRtcmU3bGlKUXRDbWhvZ2RCRVBZSDF6dU1lcExBd0lvWjZQNC1LU0tsSkVnNDA4Y0hSWmRDb0lwMWhocGlsWEdZ?oc=5",
+      "title": "姫路城の写真：姫路城×彩時記（ライティングインスタレーション）［こうの］",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oS0JzMEdSSlZjRjJHN2I1QVJkc1h6Q2liTDdoVTd1b1Y3c1RqS3NkT0FOdlRVc29UUHVHTi10Q2tMVzM2SE5DUUJNME9WZXBTcGpUeFM3NA?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "PR TIMES",
-      "cat": "Architecture",
+      "source": "銀座経済新聞",
+      "cat": "Art",
       "date": "2027.01.02",
-      "title": "10月21日は「あかりの日」第1回「あかりの日」フォトコンテスト 204点の応募作品から最優秀賞が決定",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xZm9hTl8tUG9Ka3VqQzFlV1IyNGZiSXRTMjU5R1NiVHhvUkZuTGEtZjZXb2tVak1DczVMbEgzbFU2Nkl0VGU1OFFpa3JUOVZSRkZsa3ZBTVBjVzUwblNHVndfZ3I0b3otLU04?oc=5",
+      "title": "ライティング・アーキテクト・豊久将三さんが光のインスタレーション",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VUEdnaDRha250ZGI0LTdpM1ZkUDQwRmxWUGRQU2xRdWI5cV9sSUhqX0Uyc3Y4UjBwblZkZkpLUnRnY0Znd1FxdzVobUFZS0k?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "Newscast.jp",
-      "cat": "Architecture",
+      "source": "中日新聞Web",
+      "cat": "Art",
       "date": "2027.01.02",
-      "title": "コイズミ照明の2製品が『2023年度グッドデザイン賞』を受賞 「arkia 調光器付きブラケットライト」「andonΦ142」",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FSGx1MHVLYXNrZnZVWkJVaWFoRURuVzF0NUdWUWlTczVhVS1pdjJfOWNjYnhfY2xyQ3NRelRpc2dBV1ZZcS1R?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "九州大学",
-      "cat": "Architecture",
-      "date": "2027.01.02",
-      "title": "ビッグリーフが照明普及賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qM204TU5KcXM3c0JwV0kxb1JEQnRvTEFpZTN4SXBYTDlmTmlKQkVqWUN0T0tVU2Y0X0NSU01WUDZIRUpuUXZzNGFUbU90aTRmOVdxT1FWYW00WEk?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "アイリスオーヤマ株式会社",
-      "cat": "Architecture",
-      "date": "2027.01.02",
-      "title": "高効率LED照明 | LED照明「省エネ大賞」受賞 | 環境 | 取り組み事例 | アイリスグループのサステナビリティ | 企業情報",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2g3STM1QUZKVmlDamc4SXBWQm11elg3ak9zWlp2ejhqcURZTVlQR0laSzMycmZGU19nT25wcnRNVlQ1SVl3VU9RVTJzNUdOSXphYTRzTFlja3AtVG55X2laTjVPTFl3MkdCTTJCS3M0MHVBdjFELTgzWlItbUFkSnU5MW5Cbkl2ZWEtYURTMEs3bnJEQTYxcktmQ21JN2xhOU1WNTNYSTVGa3ZTN1BDR3VEMm83MkN0?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "ELLE",
-      "cat": "Architecture",
-      "date": "2027.01.02",
-      "title": "「EDIDA」ヤング・ジャパニーズ・デザイナー賞の薄上紘太郎による照明が製品化",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wOVk2Q2xxUmQyWWRIOWhTRnRtQTJ0YXRTT25sSVpzQVZQSFZFX1FjYWMyUE1KdTBfYnZGeVlxenc0eU9sTUVhU1V3VXlhYnBwVmlEYjFWamJMX2JvMEdiUFBFZXN6eHdjSk8ySkdzenRFOG83WDdpdDhrOXhMczQ?oc=5",
-      "excerpt": "",
-      "today": true
-    },
-    {
-      "source": "PR TIMES",
-      "cat": "Architecture",
-      "date": "2027.01.02",
-      "title": "イタリアデザイン賞を受賞した普段も災害時も使える照明 | YUJI YANAGISAWA DESIGN INC.のプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pRVMzQ2dxbmpPSjhxaXlQT0NsSFpILVRtbHM2OTNDT1BVMldDa19XT2ZMWXBiQV9WTlh0UnBmSWZhWTRkYTBPclFlUHJEZVAzalVUeE92Tm5FWUprc3FnMmxYODhmSjhlRFZz?oc=5",
+      "title": "光と影 ＳＦ的世界へ 「特殊照明作家」市川平さん セルフコラボ展",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RbVM0Nnp6NFZjcXBtUlQ1OXJLenZZdGp4S2QtZ2tNcnY4Wm9XY2dxaGlJSnBQMUxuTktYbEFvU0hXRjI3TmxHWmN1Y1FEU1dSU2dR?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -170,11 +134,20 @@ window.LUMINO_DATA = {
       "today": true
     },
     {
-      "source": "どらったら！！",
+      "source": "美術展ナビ",
       "cat": "Architecture",
       "date": "2027.01.02",
-      "title": "＃２２６４ 黎明小橋が照明学会「２０２５年照明デザイン賞」に入賞",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yblczOElHUzR5OVRMQ1pHN0FyM3k3YmFaRFFzbklUMXlBZlhLMUl3d1BmVVpJenJFanFMcklnM21rTnRYb3JYX2dVOGJRWXBTdWJzYS1zWDRtcmdUNXVXaXlJV3N2UDVrTnc?oc=5",
+      "title": "【プレビュー】「北欧のあかり展」日本橋髙島屋S.C.（東京）で3月5日から24日まで 暮らしや建築と調和する心地よいあかりに出会う",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQzVOc2x3TldOUldNZjJ5WFFZZk5pUThTc3FsUjlRWnlZNlZ4aTlOdTNodUZrRk5WRHFidGlpY2w1cjBjZi1kSmZMcnpYLWdaVHJzLWx3V1VKU1JsN3lqc1FxRWk3cU1N?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Technology",
+      "date": "2027.01.02",
+      "title": "【トーヨーキッチンスタイル先行発売】FLOSの最新作商品が登場！タイムレスでノスタルジックな照明「スーパーワイヤーT」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbFd2UlU3Sk5wUzJGMTVjb2QyR3U3T2M3UEJMb1p0YXhWeWFXeW5CMnJJQlJUb0pTMEI3a3RCWE5jeFNBM2w4N1p5OEFlT28xclg1TWFTY29KbkI4VUlIdmRTYkFfSFEyVXc?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -182,35 +155,62 @@ window.LUMINO_DATA = {
       "source": "PR TIMES",
       "cat": "Architecture",
       "date": "2027.01.02",
-      "title": "阪神甲子園球場のLED化で第41回日本照明賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYTk1tclVQZzV5WFAxUE9ub0xnRldkU3g5WTdaZUt3a1ZTNFk2UVFwb25XVkJ6ZXd6QVVTNmw5OTNXdC1kMHZQdElNQWFGVm5pdGJjMzdKVHQ0VXFoWTkxQVF5ekNRalpvc2Vj?oc=5",
+      "title": "日本初！イタリアを代表する照明ブランド「FLOS」のショールーム「Flos Design Space」が誕生！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS0s0TTQzTTRyQ3RTR05ROUt6bVpTMV9VNHVnUGNZVVlKdzEtOEVfY2Fsc3NCSS1iS182TDZGR1dzOTFkcjRadkxLN2E5OFBIMFlsbHMxV3djempTeldEN0V4TWRoR0RtWEhB?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "東京新聞",
-      "cat": "Architecture",
+      "source": "TECTURE MAG",
+      "cat": "Art",
       "date": "2027.01.02",
-      "title": "富岡製糸場の「西置繭所」 照明デザインで優秀賞 「良質な展示空間が誕生」",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83aEdLdmp6S19KSGxyRlJ0S3dIUXJuOE55NHFaclRjaWczUUhQTWh2cW1lMGQxUkdsZktoWllPWTFMWHpZbElIWl9QQ2tsaG5vS21J?oc=5",
+      "title": "レガレリーア / 長谷川雅紀特注照明展「縞」 - 1台からオーダー照明の制作に対応している特注照明メーカーの展示会、TIERS GALLERYにて12/11まで",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWC1ZYnBwZER4SGJBN0VmdzRpN2FwM1NsMEprN0lxN0tkWkN5b21uNENkOTh4SDVYOTdQclhUYnRwaVdGbFZTRWQ5OUVQZTJEb2UwTW9heWI?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "物流ニュースのLNEWS",
+      "source": "www.axismag.jp",
       "cat": "Architecture",
       "date": "2027.01.02",
-      "title": "ESR／尼崎DCが「2022年照明施設賞」を照明学会より受賞",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pTzBGWEg0dzRiR052SVBKc285V0V3U0I0T0R1SFc3TUdPVWxMRnpGZ0NKZFJDMUtfN0lSZHZ0OTNiUk10UktpNW9fdGthMDVTUkpyUw?oc=5",
+      "title": "ワイ・エス・エムと7組のデザイナーによる 照明展「BEHIND THE LIGHT」開催",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZklCY1l3ZU1kNmEtektHVnFnbEJXNWVBZGlQSDFWOEJGR3JIaUdJcGxuSE1lZ1ZJdldrb19PRkVnS2VQNnZqZUU3UDlRd01JZDFLTWhnb3F3OThT?oc=5",
       "excerpt": "",
       "today": true
     },
     {
-      "source": "上毛新聞電子版",
+      "source": "日テレNEWS NNN",
+      "cat": "Art",
+      "date": "2027.01.02",
+      "title": "“インテリアのパリコレ”で特別展示 照明デザイナーの日本人親子がプロデュース（2024年9月6日掲載）｜日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1ZzQnNKTUlJYWVjQjZxUjRicXpMSjhURGtkZ25LM1p3MFRaTEZyX2U0bXdZVk1jRDE3U0x4MXRkVVJtdGpTSkFNdzZXTXZmTUE3TEptYUxjZktSQ0UxSHpQRkQ5azRrUXNoX2lEZjVBSlk4bkstZl9vX3FHcnZ6NTg3V1g?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "福井新聞社",
+      "cat": "Art",
+      "date": "2027.01.02",
+      "title": "福井県立恐竜博物館の世界を際立たせる照明の力 特別展「獣脚類」手掛けたプロのこだわりとは",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQVFFNDZONUh6VmxUREZCbzA4bFZKQ1FqZ2tyRXdwNjRVV3lSTkFKczROM2lBZlFYZnE5M2JfN0E1eE1TdUdXd21objVjXzJWWFh6NlIyYnA1YlZRN3c?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "AXIS",
       "cat": "Architecture",
       "date": "2027.01.02",
-      "title": "富岡製糸場の西置繭所が優秀賞 照明学会の照明デザイン賞 見学者への配慮評価",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0VUpfcFZlYUpDeW1yNDBrTUx4UjJxOElDN3NYUTZ6OF9EWFVEaTBFVnlXcjZPQnlNLXNmUy1nMXNGYS13bDc4b19VeTgtUUxVOWJfcXB3NGRaalFNZkRF?oc=5",
+      "title": "機にかかる絹糸の美しさを照明に 坂下 麦「HAKU」がDESIGN LIVEで展示",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCVGFLaDdnTWxvRVNleG9USnhMa1dwUExwM2R1SzBMQ2liRkY1LWdidWlHMXNuaEZEck5hSWFQaVg0bGY3RkhmSmVNRzItT2dJZWJjRXliYUVzd245?oc=5",
+      "excerpt": "",
+      "today": true
+    },
+    {
+      "source": "PR TIMES",
+      "cat": "Architecture",
+      "date": "2027.01.02",
+      "title": "イタリア照明ブランド「FLOS」の人気アイテムを多数展示！「Flos Design Space」を10月12日（土）IDC OTSUKA 新宿ショールームに新設",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11MXA4OUhGYzktZ3Vkc3ROc0RHeHpVckVVV2ViVEMwR3Q0bmxkNWJYcS1XZWc2RjREa1k0eVpIbzNPMEpmbzdqQ1JGWWpTN1l1TW5LUk9Fd3QtYmhIZTh6RW0wTGQ1NzgxSkVV?oc=5",
       "excerpt": "",
       "today": true
     },
@@ -447,17 +447,6 @@ window.LUMINO_DATA = {
       "excerpt": "",
       "thumbnailUrl": "images/news/bd6dca2bc6897288.jpg",
       "remoteThumbnailUrl": "https://www.dnlighting.co.jp/case/assets/media/case/197/oronishikita_13.jpg",
-      "today": false
-    },
-    {
-      "source": "シリウスライティングオフィス",
-      "cat": "Architecture",
-      "date": "2026.11.18",
-      "title": "【掲載情報】近代建築 2026年10月号にて下記物件が掲載されております。",
-      "url": "https://www.sirius-ltg.com/news/%e6%9c%aa%e5%88%86%e9%a1%9e/1472/",
-      "excerpt": "",
-      "thumbnailUrl": "images/news/309de85286dea02b.jpg",
-      "remoteThumbnailUrl": "https://www.sirius-ltg.com/news/wp-content/uploads/sites/2/2026/11/2855164_o.jpg",
       "today": false
     }
   ]
